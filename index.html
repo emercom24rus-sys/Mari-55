@@ -1,0 +1,1640 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>М-55 • CANNES 2027 — Закрытая премьера</title>
+<meta name="description" content="Киноакадемия жизни представляет юбилейный блокбастер М-55. 5 января 2027, 16:00 • Ресторан «Канны», г. Канск. Именные приглашения: Михаил, Людмила, Юрий, Дмитрий.">
+<meta name="theme-color" content="#FAF5E9">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="CANNES 2027 — ЗАКРЫТАЯ ПРЕМЬЕРА • М-55">
+<meta property="og:description" content="5 января 2027, 16:00 • Ресторан «Канны», г. Канск. Black Tie / Cocktail. Главные роли — за вами!">
+<!-- Обложка для мессенджеров: кнопка «Обложка PNG» в приглашении создаёт og-cover.png (1200×630) прямо в браузере. Положите файл рядом с index.html или укажите абсолютный URL. -->
+<meta property="og:image" content="og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CANNES 2027 — М-55, красная дорожка, 5 января 2027">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CANNES 2027 — ЗАКРЫТАЯ ПРЕМЬЕРА • М-55">
+<meta name="twitter:description" content="5 января 2027, 16:00 • Ресторан «Канны», г. Канск. Главные роли — за вами!">
+<meta name="twitter:image" content="og-cover.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF5E9'/%3E%3Cpath d='M32 9c2 13 7 18 20 20-13 2-18 7-20 20-2-13-7-18-20-20 13-2 18-7 20-20Z' fill='%23C9A227'/%3E%3C/svg%3E">
+<!--
+  ═══════════════ КАК НАСТРОИТЬ ═══════════════
+  1) Именные ссылки для гостей: ?name=mikhail • ?name=lyudmila • ?name=yuri • ?name=dmitry
+     (понимает и кириллицу: ?name=Михаил). Имя также выбирается кнопками в открытке.
+  2) RSVP-номер уже задан: +7 923 318-36-56 (WhatsApp и MAX). Меняется в CONFIG ниже.
+  3) ФОТОГРАФИИ ДЛЯ ФОНА: сцены ниже повторяют приложенные фото (лестница с папарацци,
+     красная дорожка, афиша Канн-65). Чтобы поставить сами фотофайлы, положите их рядом
+     с index.html и пропишите в :root переменные --photo-hero / --photo-bg / --photo-poster.
+  4) Шрифты — Fontsource CDN (Playfair Display, Montserrat, Marck Script, кириллица).
+-->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/playfair-display:vf@latest/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/playfair-display:vf@latest/wght-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/montserrat:vf@latest/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/marck-script@latest/index.css">
+<style>
+:root{
+  /* Фотографии фона: url('stairs.jpg'), url('carpet.jpg'), url('poster.jpg') — положите файлы рядом */
+  --photo-hero:none;
+  --photo-bg:none;
+  --photo-poster:none;
+  --ivory:#FAF5E9; --paper:#FFFCF3; --cream:#F4EBD6; --champagne:#F0DFAE;
+  --gold:#C9A227; --gold-deep:#9A7A16; --gold-soft:#E6C878; --gold-line:rgba(178,141,42,.5);
+  --burgundy:#6E1423; --burgundy-2:#8E1F33; --crimson:#A31621; --carpet:#C22030;
+  --navy:#22304F; --ink:#2B3550; --muted:#7C7157; --muted-2:#9A8E70;
+  --success:#1FA855; --info:#2E7CF6;
+  --serif:'Playfair Display Variable','Playfair Display',Georgia,'Times New Roman',serif;
+  --sans:'Montserrat Variable','Montserrat','Segoe UI',system-ui,-apple-system,sans-serif;
+  --script:'Marck Script','Segoe Script',cursive;
+  --ease:cubic-bezier(.22,.9,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 16px/1.6 var(--sans);min-height:100vh;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+body.locked{overflow:hidden}
+[hidden]{display:none!important}
+::selection{background:rgba(201,162,39,.35)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+*{scrollbar-width:thin;scrollbar-color:#C4A035 rgba(178,141,42,.14)}
+::-webkit-scrollbar{width:9px;height:9px}
+::-webkit-scrollbar-track{background:rgba(178,141,42,.12);border-radius:9px}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#D9B54A,#9A7A16);border-radius:9px;border:2px solid var(--ivory)}
+::-webkit-scrollbar-thumb:hover{background:#B8912A}
+
+/* ───────── фон-сцена: красная дорожка с папарацци (по фото) ───────── */
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bg-scene{position:absolute;inset:-3%;width:106%;height:106%;animation:bgDrift 46s ease-in-out infinite alternate;transform-origin:50% 62%}
+.bg-scene svg{width:100%;height:100%;display:block}
+@keyframes bgDrift{from{transform:scale(1) translateY(0)}to{transform:scale(1.07) translateY(-14px)}}
+.bg-photo{position:absolute;inset:0;background-image:var(--photo-bg);background-size:cover;background-position:center;opacity:.55}
+.bg-veil{position:absolute;inset:0;background:radial-gradient(92% 72% at 50% 36%,rgba(250,245,233,.95) 0%,rgba(250,245,233,.85) 55%,rgba(250,245,233,.7) 100%),linear-gradient(180deg,rgba(250,245,233,.9),rgba(250,245,233,.76) 52%,rgba(250,245,233,.88))}
+.bg-glow{position:absolute;border-radius:50%;filter:blur(64px)}
+.g1{width:56vmax;height:56vmax;top:-22vmax;right:-16vmax;background:radial-gradient(circle,rgba(233,205,122,.42),rgba(233,205,122,0) 62%);animation:drift1 26s ease-in-out infinite alternate}
+.g2{width:44vmax;height:44vmax;bottom:-18vmax;left:-14vmax;background:radial-gradient(circle,rgba(194,32,48,.12),rgba(194,32,48,0) 62%);animation:drift2 32s ease-in-out infinite alternate}
+@keyframes drift1{from{transform:translate(0,0)}to{transform:translate(-5vmax,4vmax)}}
+@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(5vmax,-4vmax)}}
+body::after{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");background-size:180px 180px}
+#stars{position:absolute;inset:0}
+.star{position:absolute;border-radius:50%;background:#D9B54A;box-shadow:0 0 6px 1px rgba(217,181,74,.75);animation:twinkle var(--tw,4s) ease-in-out var(--td,0s) infinite}
+.star.svg-star{background:none;box-shadow:none;color:#D9B54A}
+.star.svg-star svg{width:100%;height:100%;display:block}
+.star.flashy{background:#FFF6DC;box-shadow:0 0 12px 3px rgba(255,244,214,.9);animation:paparazzi var(--tw,11s) linear var(--td,0s) infinite}
+@keyframes twinkle{0%,100%{opacity:.12;transform:scale(.7)}50%{opacity:.95;transform:scale(1.15)}}
+@keyframes paparazzi{0%,86%,100%{opacity:0;transform:scale(.4)}89%{opacity:1;transform:scale(1.6)}92%{opacity:.15;transform:scale(.9)}95%{opacity:.7;transform:scale(1.1)}}
+.pflash{opacity:0;animation:pflash var(--fd,4s) linear var(--fdel,0s) infinite}
+@keyframes pflash{0%,84%,100%{opacity:0}87%{opacity:1}90%{opacity:.15}94%{opacity:.75}}
+
+/* ───────── открытка ───────── */
+.page{position:relative;z-index:1;max-width:620px;margin:0 auto;padding:clamp(10px,3vw,30px) clamp(10px,3vw,24px) calc(20px + env(safe-area-inset-bottom))}
+.card{position:relative;border:1px solid var(--gold-line);border-radius:16px;background:linear-gradient(180deg,var(--paper) 0%,#FBF5E6 100%);box-shadow:0 30px 70px -34px rgba(110,75,20,.45),inset 0 1px 0 rgba(255,255,255,.7);padding:clamp(16px,4.5vw,32px) clamp(14px,4vw,30px) clamp(18px,4.5vw,28px)}
+.card::before{content:"";position:absolute;inset:7px;border:1px solid rgba(178,141,42,.35);border-radius:11px;pointer-events:none}
+.js .card{animation:cardIn .9s var(--ease) both}
+@keyframes cardIn{from{opacity:0;transform:translateY(26px) scale(.985)}to{opacity:1;transform:none}}
+.corner{position:absolute;width:9px;height:9px;background:var(--paper);border:1px solid var(--gold);transform:rotate(45deg);z-index:2}
+.c-tl{top:3px;left:3px}.c-tr{top:3px;right:3px}.c-bl{bottom:3px;left:3px}.c-br{bottom:3px;right:3px}
+.filmstrip{position:relative;height:26px;border-radius:5px;overflow:hidden;background:linear-gradient(180deg,#243252,#1B2740);box-shadow:inset 0 1px 0 rgba(230,200,120,.35),inset 0 -1px 0 rgba(230,200,120,.35)}
+.filmstrip::before,.filmstrip::after{content:"";position:absolute;left:10px;right:10px;height:5px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--paper) 0 7px,transparent 7px 17px);opacity:.92}
+.filmstrip::before{top:4px}.filmstrip::after{bottom:4px}
+.filmstrip i{position:absolute;left:10px;right:10px;top:11px;bottom:11px;background:repeating-linear-gradient(90deg,rgba(240,223,174,.3) 0 1px,transparent 1px 24px)}
+.fs-top{margin-bottom:20px}.fs-bot{margin-top:22px}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* шапка */
+.fest-badge{display:block;width:clamp(96px,26vw,122px);height:auto;margin:2px auto 4px}
+.eyebrow{font:700 9.5px/1 var(--sans);letter-spacing:.42em;text-indent:.42em;color:var(--gold-deep);text-align:center;text-transform:uppercase}
+.t-main{display:block;font:900 clamp(34px,9.6vw,54px)/1.05 var(--serif);color:var(--navy);letter-spacing:.04em;text-align:center;margin-top:10px}
+.t-dash{display:block;text-align:center;font:700 clamp(11px,3vw,14px)/1.4 var(--sans);letter-spacing:.32em;text-indent:.32em;color:#8A6A12;margin-top:9px;text-transform:uppercase}
+.subtitle{margin:14px auto 0;max-width:42ch;text-align:center;font:italic 500 clamp(16px,4.4vw,19px)/1.5 var(--serif);color:#4A5573}
+
+/* кадр с красной дорожки (фото-сцена) */
+.still{position:relative;margin-top:18px;padding-top:62%;border-radius:12px;overflow:hidden;border:1px solid var(--gold-line);box-shadow:0 18px 40px -22px rgba(20,15,5,.55);cursor:pointer;background:#1B2230}
+.still-inner{position:absolute;inset:0}
+.still-scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.still-photo{position:absolute;inset:0;background-image:var(--photo-hero);background-size:cover;background-position:center}
+.still-inner::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 100% at 50% 40%,transparent 55%,rgba(8,10,16,.35) 100%)}
+.vf{position:absolute;width:16px;height:16px;border:2px solid rgba(240,223,174,.9);z-index:3}
+.vf-tl{top:9px;left:9px;border-right:none;border-bottom:none}
+.vf-tr{top:9px;right:9px;border-left:none;border-bottom:none}
+.vf-bl{bottom:9px;left:9px;border-right:none;border-top:none}
+.vf-br{bottom:9px;right:9px;border-left:none;border-top:none}
+.live-tag{position:absolute;top:13px;left:33px;z-index:3;display:flex;align-items:center;gap:5px;font:700 8px/1 var(--sans);letter-spacing:.22em;color:#F0DFAE}
+.live-tag i{width:6px;height:6px;border-radius:50%;background:#E8404C;animation:pulse 1.6s infinite}
+.frame-no{position:absolute;top:13px;right:33px;z-index:3;font:700 8px/1 var(--sans);letter-spacing:.22em;color:#F0DFAE}
+.still-title-wrap{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;gap:clamp(4px,2vw,12px);padding-bottom:16px;white-space:nowrap}
+.hero-palm{width:clamp(28px,8.5vw,58px);height:auto;color:#E6C878;stroke-width:.9;flex:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.55))}
+.hero-palm.right{transform:scaleX(-1)}
+.hero-title{font:900 clamp(52px,16.5vw,100px)/.95 var(--serif);letter-spacing:.01em;color:#E9C766;filter:drop-shadow(0 3px 14px rgba(0,0,0,.6));transition:transform .3s var(--ease)}
+.still:hover .hero-title{transform:scale(1.03)}
+.still:active .hero-title{transform:scale(.97)}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .hero-title{background:linear-gradient(100deg,#B8912A 0%,#E9C766 20%,#FFF0BE 40%,#E3C05C 55%,#C9A227 75%,#FFF0BE 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:goldSheen 7s ease-in-out infinite}
+}
+@keyframes goldSheen{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
+.slate{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:26px 13px 9px;background:linear-gradient(180deg,transparent,rgba(8,10,16,.74));font:700 8.5px/1.4 var(--sans);letter-spacing:.2em;color:#F0DFAE;text-transform:uppercase}
+.slate span{display:inline-flex;align-items:center;gap:6px}
+.slate .ic{width:12px;height:12px}
+.sash{position:relative;z-index:0;width:fit-content;max-width:100%;margin:16px auto 0;background:linear-gradient(180deg,#7C1A2C,#5A0F1C);color:var(--champagne);font:700 9.5px/1.9 var(--sans);letter-spacing:.2em;text-indent:.2em;text-transform:uppercase;text-align:center;padding:8px 18px;border-radius:3px;box-shadow:0 8px 18px -8px rgba(110,20,35,.55)}
+.sash::before,.sash::after{content:"";position:absolute;top:6px;height:100%;width:26px;background:#4A0C16;z-index:-1}
+.sash::before{left:-14px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,38% 50%)}
+.sash::after{right:-14px;clip-path:polygon(0 0,100% 0,62% 50%,100% 100%,0 100%)}
+
+/* гость и именной список */
+.guest{margin-top:26px;text-align:center}
+.guest-label{font:700 11px/1.6 var(--sans);letter-spacing:.26em;text-indent:.26em;color:var(--gold-deep);text-transform:uppercase}
+.guest-name{display:inline-flex;align-items:center;gap:9px;margin-top:6px;background:none;border:none;cursor:pointer;font:400 clamp(30px,8.5vw,40px)/1.25 var(--script);color:var(--navy);padding:2px 10px;border-bottom:1px dashed rgba(178,141,42,.6);transition:color .25s}
+.guest-name:hover{color:#7A1626}
+.guest-name .ic{width:15px;height:15px;color:#B8912A;opacity:.75}
+#guestNameText{display:inline-block}
+#guestNameText.swap{animation:nameSwap .5s var(--ease)}
+@keyframes nameSwap{0%{opacity:0;transform:translateY(9px)}100%{opacity:1;transform:none}}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.chip{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 6px 9px;border-radius:10px;border:1px solid var(--gold-line);background:linear-gradient(180deg,#FFFDF4,#F8F0DC);cursor:pointer;font:600 13.5px/1.2 var(--sans);color:var(--navy);transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s;-webkit-tap-highlight-color:transparent}
+.chip small{font:700 8px/1 var(--sans);letter-spacing:.18em;color:var(--gold-deep);text-transform:uppercase}
+.chip:hover{transform:translateY(-2px);box-shadow:0 8px 18px -10px rgba(154,122,22,.55)}
+.chip:active{transform:scale(.96)}
+.chip .chip-star{display:none;position:absolute;top:5px;right:6px;width:9px;height:9px;color:#E6C878}
+.chip[aria-pressed="true"]{background:linear-gradient(160deg,#8E1F33,#5A0F1C);color:#F5E6B8;border-color:rgba(240,223,174,.6);box-shadow:0 10px 22px -10px rgba(110,20,35,.6)}
+.chip[aria-pressed="true"] small{color:#E6C878}
+.chip[aria-pressed="true"] .chip-star{display:block}
+.chips-hint{margin-top:9px;font:500 10.5px/1.6 var(--sans);letter-spacing:.04em;color:var(--muted-2)}
+@media (max-width:379px){.chips{grid-template-columns:repeat(2,1fr)}}
+
+/* таймер */
+.cd{margin-top:28px}
+.cd-head{display:flex;align-items:center;justify-content:center;gap:9px;font:700 10.5px/1 var(--sans);letter-spacing:.3em;text-indent:.3em;color:var(--gold-deep);text-transform:uppercase}
+.cd-head .ic{width:15px;height:15px}
+.live-dot{width:7px;height:7px;border-radius:50%;background:var(--crimson);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(163,22,33,.45)}70%{box-shadow:0 0 0 9px rgba(163,22,33,0)}100%{box-shadow:0 0 0 0 rgba(163,22,33,0)}}
+.cd-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:13px}
+.cd-cell{position:relative;background:linear-gradient(180deg,#7A1626,#531019);border:1px solid rgba(240,223,174,.5);border-radius:10px;padding:13px 4px 10px;text-align:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 -7px 14px rgba(0,0,0,.25),0 10px 20px -12px rgba(110,20,35,.55);transition:transform .3s var(--ease)}
+.cd-cell:hover{transform:translateY(-2px)}
+.cd-cell::before{content:"";position:absolute;inset:3px;border:1px solid rgba(240,223,174,.22);border-radius:7px;pointer-events:none}
+.cd-num{display:block;font:800 clamp(26px,8vw,40px)/1 var(--serif);font-variant-numeric:tabular-nums;color:#F0DFAE}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .cd-num{background:linear-gradient(180deg,#F7E7B5 20%,#D9B54A);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+}
+.cd-num.tick{animation:tickIn .45s var(--ease)}
+@keyframes tickIn{0%{transform:translateY(-7px);opacity:.25}100%{transform:none;opacity:1}}
+.cd-lab{display:block;margin-top:6px;font:700 8.5px/1 var(--sans);letter-spacing:.18em;text-indent:.18em;color:rgba(240,223,174,.85);text-transform:uppercase}
+.cd-banner{margin-top:13px;background:linear-gradient(160deg,#7C1A2C,#531019);border:1px solid rgba(240,223,174,.55);border-radius:12px;padding:20px 14px;text-align:center;box-shadow:0 14px 30px -14px rgba(110,20,35,.6)}
+.cd-banner b{display:block;font:800 clamp(24px,6.5vw,32px)/1.2 var(--serif);color:var(--champagne)}
+.cd-banner span{display:block;margin-top:6px;font:500 12.5px/1.5 var(--sans);color:rgba(240,223,174,.85)}
+.cd-note{margin-top:11px;text-align:center;font:500 11.5px/1.7 var(--sans);color:var(--muted)}
+.cd-note em{font-style:normal;color:var(--gold-deep);font-weight:600}
+
+/* заголовки секций */
+.sec{margin-top:32px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:15px}
+.sec-head::before,.sec-head::after{content:"";flex:1;height:1px}
+.sec-head::before{background:linear-gradient(90deg,transparent,rgba(178,141,42,.55))}
+.sec-head::after{background:linear-gradient(90deg,rgba(178,141,42,.55),transparent)}
+.sec-title{display:flex;align-items:center;gap:8px;font:700 11px/1 var(--sans);letter-spacing:.3em;text-indent:.3em;color:var(--gold-deep);text-transform:uppercase;white-space:nowrap}
+.sec-title .ic{width:16px;height:16px}
+
+/* программа */
+.scene{display:flex;gap:14px;padding:14px 2px;align-items:flex-start}
+.scene + .scene{border-top:1px dashed rgba(178,141,42,.35)}
+.medal{flex:0 0 46px;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold-line);background:radial-gradient(circle at 30% 25%,#FFF9E8,#F2E4C0);display:grid;place-items:center;color:#8A6A12;box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),0 5px 12px -6px rgba(154,122,22,.55)}
+.medal .ic{width:22px;height:22px;stroke-width:1.4}
+.scene-kicker{font:700 9.5px/1 var(--sans);letter-spacing:.28em;color:var(--gold-deep);text-transform:uppercase;margin-bottom:5px}
+.scene-text{font:500 15px/1.55 var(--sans);color:var(--ink)}
+
+/* постер-оммаж со свечой */
+.poster-frame{background:var(--paper);padding:10px;border:1px solid var(--gold-line);border-radius:6px;box-shadow:0 20px 44px -24px rgba(40,25,5,.55);transform:rotate(-1.2deg);transition:transform .5s var(--ease)}
+.poster-frame:hover{transform:rotate(0)}
+.poster{position:relative;padding-top:140%;border-radius:3px;overflow:hidden;cursor:pointer;background:radial-gradient(120% 90% at 50% 30%,#3A3A42 0%,#1C1C22 46%,#0E0E13 100%)}
+.poster-art{position:absolute;inset:0;width:100%;height:100%;display:block}
+.poster-photo{position:absolute;inset:0;background-image:var(--photo-poster);background-size:cover;background-position:center top}
+.poster::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='pn'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23pn)'/%3E%3C/svg%3E");background-size:140px 140px}
+.p-cannes{position:absolute;top:8.5%;left:0;right:0;text-align:center;font:400 clamp(34px,11.5vw,64px)/1 var(--serif);letter-spacing:.26em;text-indent:.26em;color:#EFE9DC;opacity:.94;pointer-events:none}
+.p-55{position:absolute;left:11%;bottom:24%;font:400 clamp(56px,17vw,96px)/1 var(--serif);color:#EFE9DC;pointer-events:none}
+.p-55 .ic{position:absolute;top:-6px;right:-22px;width:18px;height:18px;color:#E6C878;animation:twinkle 3.2s ease-in-out infinite}
+.p-foot{position:absolute;left:0;right:0;bottom:4.5%;text-align:center;pointer-events:none}
+.p-foot .ic{width:20px;height:20px;color:#D9C08A;stroke-width:1.1;margin:0 auto 4px;display:block}
+.p-foot b{display:block;font:700 8.5px/1.8 var(--sans);letter-spacing:.3em;text-indent:.3em;color:#D9C08A;text-transform:uppercase}
+.p-foot span{display:block;font:600 8px/1.6 var(--sans);letter-spacing:.24em;text-indent:.24em;color:#A9A196;text-transform:uppercase}
+.p-hint{position:absolute;top:3.6%;right:4%;display:inline-flex;align-items:center;gap:5px;font:700 8px/1 var(--sans);letter-spacing:.14em;color:#E6C878;text-transform:uppercase;border:1px dashed rgba(230,200,120,.55);border-radius:999px;padding:5px 8px;pointer-events:none;animation:hintPulse 2.6s ease-in-out infinite}
+.p-hint .ic{width:9px;height:9px}
+@keyframes hintPulse{0%,100%{opacity:.65}50%{opacity:1}}
+.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flick .9s ease-in-out infinite alternate}
+@keyframes flick{from{transform:scale(1) rotate(-2deg)}to{transform:scale(1.08,1.16) rotate(2.5deg)}}
+.flame.out{animation:none;transform:scale(0);opacity:0;transition:transform .45s var(--ease),opacity .45s}
+.smoke{opacity:0;transform-box:fill-box}
+.smoke.smoking{animation:smokeUp 1.7s ease-out forwards}
+@keyframes smokeUp{0%{opacity:.75;stroke-dashoffset:64;transform:translateY(0)}100%{opacity:0;stroke-dashoffset:0;transform:translateY(-16px)}}
+.poster-caption{margin-top:11px;text-align:center;font:500 10.5px/1.7 var(--sans);letter-spacing:.05em;color:var(--muted-2)}
+
+/* билет */
+.ticket-wrap{position:relative}
+.ticket{display:grid;grid-template-columns:1fr 58px;border:1px solid var(--gold-line);border-radius:12px;overflow:hidden;background:#FFFDF6;box-shadow:0 12px 28px -20px rgba(110,75,20,.5)}
+.ticket-main{padding:16px 14px 14px}
+.t-row{display:flex;gap:11px;align-items:flex-start}
+.t-row + .t-row{margin-top:14px}
+.t-ic{width:19px;height:19px;color:#8A6A12;margin-top:2px}
+.t-kicker{font:700 9px/1 var(--sans);letter-spacing:.26em;color:var(--gold-deep);text-transform:uppercase;margin-bottom:5px}
+.date-line{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+.date-big{font:700 clamp(21px,6vw,28px)/1.15 var(--serif);color:var(--navy)}
+.time-chip{background:linear-gradient(180deg,#8E1F33,#6E1423);color:#F5E6B8;font:700 14px/1 var(--sans);letter-spacing:.06em;padding:6px 12px;border-radius:999px;border:1px solid rgba(240,223,174,.5);box-shadow:0 5px 12px -6px rgba(110,20,35,.6)}
+.t-venue{font:600 15px/1.4 var(--sans);color:var(--navy)}
+.t-addr{font:500 13px/1.5 var(--sans);color:var(--muted);margin-top:2px}
+.link-gold{display:inline-flex;align-items:center;gap:5px;margin-top:7px;color:var(--gold-deep);font:600 12.5px/1 var(--sans);text-decoration:none;border-bottom:1px dashed rgba(154,122,22,.5);padding-bottom:2px;transition:color .2s,border-color .2s}
+.link-gold:hover{color:#7A5F10;border-bottom-style:solid}
+.link-gold .ic{width:13px;height:13px}
+.barcode{height:30px;margin-top:15px;border-radius:2px;opacity:.85;background:repeating-linear-gradient(90deg,#22304F 0 2px,transparent 2px 4px,#22304F 4px 7px,transparent 7px 9px,#22304F 9px 10px,transparent 10px 14px)}
+.barcode-num{margin-top:5px;text-align:center;font:600 8.5px/1.8 var(--sans);letter-spacing:.32em;color:var(--muted-2)}
+.ticket-stub{background:linear-gradient(180deg,#7A1626,#5A0F1C);border-left:2px dashed rgba(240,223,174,.55);display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;padding:12px 6px;color:var(--champagne)}
+.ticket-stub .ic{width:14px;height:14px;color:#E6C878}
+.stub-text{writing-mode:vertical-rl;text-orientation:mixed;font:700 9.5px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase}
+.stub-num{font:700 8.5px/1 var(--sans);letter-spacing:.08em;white-space:nowrap}
+.notch{position:absolute;width:16px;height:16px;border-radius:50%;background:var(--paper);border:1px solid var(--gold-line);left:calc(100% - 58px - 9px);z-index:2}
+.n-top{top:-9px}.n-bot{bottom:-9px}
+@media (max-width:379px){
+  .ticket{grid-template-columns:1fr}
+  .ticket-stub{flex-direction:row;border-left:none;border-top:2px dashed rgba(240,223,174,.55);padding:9px 12px}
+  .stub-text{writing-mode:horizontal-tb;letter-spacing:.14em;font-size:8.5px}
+  .notch{display:none}
+}
+
+/* дресс-код */
+.dress{border:1px solid var(--gold-line);background:linear-gradient(180deg,#FBF3DE,#F6EBCE);border-radius:12px;padding:20px 16px;text-align:center}
+.dress .medal{margin:0 auto 10px}
+.dress-title{font:italic 700 clamp(20px,5.6vw,24px)/1.25 var(--serif);color:var(--navy)}
+.dress-text{margin-top:7px;font:500 14.5px/1.65 var(--sans);color:var(--ink)}
+.dots{display:flex;justify-content:center;align-items:center;gap:9px;margin-top:13px}
+.dot{width:14px;height:14px;border-radius:50%;border:1px solid rgba(60,40,10,.18);box-shadow:inset 0 1px 2px rgba(255,255,255,.4)}
+.d-black{background:#1B1B20}.d-gold{background:linear-gradient(160deg,#E6C878,#B8912A)}.d-wine{background:#6E1423}.d-ivory{background:#FFFCF3;border-color:var(--gold-line)}
+.dots .ic{width:16px;height:16px;color:#B8912A;margin-left:4px}
+
+/* кнопки */
+.actions{display:grid;gap:12px;margin-top:32px}
+.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 18px;border-radius:12px;font:600 15px/1.25 var(--sans);letter-spacing:.02em;cursor:pointer;border:1px solid transparent;overflow:hidden;user-select:none;-webkit-user-select:none;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .6s var(--ease)}
+.btn:hover::after{left:130%}
+.btn:active{transform:scale(.97)}
+.btn .ic{width:19px;height:19px}
+.btn-primary{background:linear-gradient(160deg,#8E1F33,#5A0F1C);color:#F5E6B8;border-color:rgba(240,223,174,.55);box-shadow:0 14px 28px -14px rgba(110,20,35,.6),inset 0 1px 0 rgba(255,255,255,.15)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 36px -14px rgba(110,20,35,.65)}
+.btn-gold{background:linear-gradient(180deg,#FFFDF4,#F7EDD2);color:var(--navy);border-color:#C4A035;box-shadow:0 10px 22px -14px rgba(154,122,22,.6)}
+.btn-gold:hover{transform:translateY(-2px);background:#FBF3DC}
+.btn-ghost{background:transparent;color:var(--gold-deep);border-color:rgba(178,141,42,.45);padding:13px 16px;font-size:13.5px}
+.btn-ghost:hover{background:rgba(201,162,39,.09)}
+.btn-wa{background:linear-gradient(160deg,#23B85E,#178A45);color:#fff;border-color:rgba(255,255,255,.35);box-shadow:0 10px 22px -12px rgba(23,138,69,.6)}
+.btn-wa:hover{transform:translateY(-2px)}
+.btn-max{background:linear-gradient(160deg,#3E86F7,#1F5FD0);color:#fff;border-color:rgba(255,255,255,.35);box-shadow:0 10px 22px -12px rgba(31,95,208,.6)}
+.btn-max:hover{transform:translateY(-2px)}
+.action-note{font:500 11.5px/1.55 var(--sans);color:var(--muted);text-align:center;margin-top:-3px}
+.alt-row{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;font:600 12px/1 var(--sans)}
+.alt-row .link-gold{margin-top:0}
+.alt-sep{color:var(--gold-line)}
+.alt-btn{display:inline-flex;align-items:center;gap:5px;background:none;border:none;border-bottom:1px dashed rgba(154,122,22,.5);padding:0 0 2px;color:var(--gold-deep);font:600 12.5px/1 var(--sans);cursor:pointer;transition:color .2s}
+.alt-btn:hover{color:#7A5F10}
+.alt-btn .ic{width:13px;height:13px}
+
+/* подпись и титры */
+.sign{margin-top:34px;text-align:center}
+.sign-line{font:400 clamp(24px,6.4vw,30px)/1.4 var(--script);color:var(--ink);max-width:30ch;margin:0 auto}
+.sign-name{font:400 clamp(40px,11vw,52px)/1.15 var(--script);color:#7A1626;margin-top:4px}
+.flourish{display:block;width:min(240px,72%);height:auto;margin:2px auto 0}
+.credits{margin-top:24px;text-align:center;font:600 9px/2.1 var(--sans);letter-spacing:.24em;color:var(--muted-2);text-transform:uppercase}
+.rating{display:inline-block;border:1px solid var(--gold-line);border-radius:4px;padding:1px 5px;font-weight:700;color:var(--gold-deep);letter-spacing:.1em}
+.colophon{margin:16px auto 4px;text-align:center;font:600 9.5px/1.6 var(--sans);letter-spacing:.22em;text-indent:.22em;color:var(--muted-2);text-transform:uppercase}
+
+/* модальные окна */
+.modal{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(30,22,10,.5);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);opacity:0;transition:opacity .25s;overscroll-behavior:contain}
+.modal.open{opacity:1}
+.modal-card{position:relative;width:min(100%,430px);max-height:min(86vh,640px);overflow:auto;background:linear-gradient(180deg,#FFFCF3,#F8F0DC);border:1px solid #C4A035;border-radius:16px;padding:26px 20px 20px;transform:translateY(16px) scale(.97);transition:transform .3s var(--ease);box-shadow:0 30px 70px -20px rgba(40,25,5,.5)}
+.modal.open .modal-card{transform:none}
+.modal-card::before{content:"";position:absolute;inset:6px;border:1px solid rgba(178,141,42,.3);border-radius:11px;pointer-events:none}
+.modal-x{position:absolute;top:11px;right:11px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(178,141,42,.4);background:#FFFDF4;color:#8A6A12;display:grid;place-items:center;cursor:pointer;z-index:2;transition:background-color .2s}
+.modal-x:hover{background:#F6EBCE}
+.modal-x .ic{width:15px;height:15px}
+.modal-eyebrow{font:700 9px/1 var(--sans);letter-spacing:.34em;text-indent:.34em;color:var(--gold-deep);text-align:center;text-transform:uppercase}
+.modal-title{margin-top:9px;text-align:center;font:800 clamp(20px,5.6vw,24px)/1.25 var(--serif);color:var(--navy)}
+.modal-sub{margin:9px auto 0;max-width:36ch;text-align:center;font:500 12.5px/1.6 var(--sans);color:var(--muted)}
+.msg-quote{margin:15px 0;padding:13px 14px;background:rgba(201,162,39,.1);border:1px dashed rgba(178,141,42,.5);border-radius:10px;text-align:center;font:italic 600 15.5px/1.5 var(--serif);color:var(--navy)}
+.modal-actions{display:grid;gap:10px}
+.phone-row{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:13px}
+.phone-link{display:inline-flex;align-items:center;gap:7px;color:var(--navy);font:600 13.5px/1 var(--sans);text-decoration:none;border-bottom:1px dashed rgba(178,141,42,.5);padding-bottom:2px}
+.phone-link .ic{width:14px;height:14px;color:#8A6A12}
+.icon-btn{width:30px;height:30px;border-radius:50%;border:1px solid var(--gold-line);background:#FFFDF4;color:#8A6A12;display:grid;place-items:center;cursor:pointer;transition:background-color .2s}
+.icon-btn:hover{background:#F6EBCE}
+.icon-btn .ic{width:13px;height:13px}
+.msg-note{margin-top:10px;text-align:center;font:500 10.5px/1.6 var(--sans);color:var(--muted-2)}
+.name-input{width:100%;margin-top:15px;padding:13px 14px;font:500 16px/1.3 var(--sans);color:var(--navy);background:#FFFDF4;border:1px solid var(--gold-line);border-radius:10px;transition:border-color .2s,box-shadow .2s}
+.name-input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.22)}
+.name-hint{margin-top:9px;font:500 11px/1.6 var(--sans);color:var(--muted-2);text-align:center}
+.modal-actions.row2{grid-template-columns:1fr 1fr;margin-top:15px}
+
+/* тост / вспышка / конфетти */
+#toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translate(-50%,16px);opacity:0;pointer-events:none;z-index:95;display:flex;align-items:center;gap:9px;max-width:min(92vw,460px);background:var(--navy);color:#F5E6B8;border:1px solid rgba(240,223,174,.5);border-radius:999px;padding:11px 17px;font:600 12.5px/1.45 var(--sans);box-shadow:0 16px 36px -12px rgba(20,25,45,.6);transition:opacity .3s,transform .3s var(--ease)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toast .ic{width:15px;height:15px;color:var(--gold-soft)}
+#flashLayer{position:fixed;inset:0;z-index:65;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 28%,rgba(255,255,255,.95),rgba(255,248,230,.55) 42%,rgba(255,248,230,0) 78%)}
+#flashLayer.go{animation:cameraFlash .7s ease-out}
+@keyframes cameraFlash{0%{opacity:0}10%{opacity:.9}24%{opacity:.12}38%{opacity:.55}100%{opacity:0}}
+#confettiCanvas{position:fixed;inset:0;z-index:70;pointer-events:none}
+
+/* появление при прокрутке */
+.js-anim .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.js-anim .reveal.in{opacity:1;transform:none}
+
+@media (min-width:520px){
+  .actions{grid-template-columns:1fr 1fr}
+  .actions .btn-primary{grid-column:1/-1}
+  .action-note,.alt-row{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- спрайт иконок -->
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9CF8B"/><stop offset=".55" stop-color="#C9A227"/><stop offset="1" stop-color="#9A7A16"/>
+    </linearGradient>
+    <g id="g-palm" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12.2 21.5C12 15.5 12.4 9.5 14.2 3.2"/>
+      <path d="M13.8 5.2C11.4 5.8 9.2 5.2 7.5 3.4"/>
+      <path d="M13.3 8.2C10.6 8.8 8.1 8.1 6.1 6.1"/>
+      <path d="M12.9 11.2C10.1 11.8 7.4 11 5.3 8.9"/>
+      <path d="M12.65 14.2C9.8 14.8 7 14 4.9 11.9"/>
+      <path d="M12.5 17.2C9.8 17.8 7.2 17.1 5.1 15.2"/>
+      <path d="M14.2 3.2C16.6 3.4 18.6 4.6 19.9 6.7"/>
+      <path d="M13.7 6.4C16.3 6.5 18.5 7.7 19.9 9.9"/>
+      <path d="M13.25 9.6C15.9 9.7 18.2 10.9 19.6 13.1"/>
+      <path d="M12.9 12.8C15.5 12.9 17.7 14.1 19 16.3"/>
+      <path d="M12.65 16C15.1 16.1 17.2 17.2 18.4 19.3"/>
+    </g>
+    <g id="g-clapper" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3.2 10.2h17.6v8.4a2 2 0 0 1-2 2H5.2a2 2 0 0 1-2-2Z"/>
+      <path d="M3.2 10.2 2.6 7.5a1.9 1.9 0 0 1 1.5-2.2L17.7 2.7a1.9 1.9 0 0 1 2.2 1.5l.6 2.7Z"/>
+      <path d="M7 4.5 9.3 8M12 3.6l2.3 3.5M17 2.7l2.3 3.5"/>
+    </g>
+    <g id="g-dress" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9.2 4.6V2.6M14.8 4.6V2.6"/>
+      <path d="M9.2 4.6C9.8 6.2 10.7 7 12 7c1.3 0 2.2-.8 2.8-2.4"/>
+      <path d="M9.2 4.6l1.3 4.8-4.2 10.3c1.7 1 3.7 1.5 5.7 1.5s4-.5 5.7-1.5L13.5 9.4l1.3-4.8"/>
+      <path d="M10.5 9.4h3"/>
+    </g>
+    <g id="g-pin" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21.4S5.6 15.9 5.6 10.9a6.4 6.4 0 0 1 12.8 0c0 5-6.4 10.5-6.4 10.5Z"/>
+      <circle cx="12" cy="10.8" r="2.4"/>
+    </g>
+    <g id="g-cal" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.4" y="4.8" width="17.2" height="16" rx="2.2"/>
+      <path d="M3.4 9.6h17.2M8.2 2.8v3.6M15.8 2.8v3.6"/>
+      <path d="m12 12.6.85 1.7 1.9.28-1.37 1.34.32 1.9-1.7-.92-1.7.92.32-1.9-1.37-1.34 1.9-.28Z" fill="currentColor" stroke="none"/>
+    </g>
+    <g id="g-clock" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3.1 1.9"/>
+    </g>
+    <g id="g-star" fill="currentColor" stroke="none">
+      <path d="M12 3.4c.8 5.2 2.9 7.3 8.1 8.1-5.2.8-7.3 2.9-8.1 8.1-.8-5.2-2.9-7.3-8.1-8.1 5.2-.8 7.3-2.9 8.1-8.1Z"/>
+    </g>
+    <g id="g-copy" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="8.8" y="8.8" width="12" height="12" rx="2"/>
+      <path d="M5.8 15.2H5A2.2 2.2 0 0 1 2.8 13V5A2.2 2.2 0 0 1 5 2.8h8A2.2 2.2 0 0 1 15.2 5v.8"/>
+    </g>
+    <g id="g-download" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3.4v10.8M7.8 10.4l4.2 4.2 4.2-4.2"/>
+      <path d="M4.4 17.4V19a2 2 0 0 0 2 2h11.2a2 2 0 0 0 2-2v-1.6"/>
+    </g>
+    <g id="g-share" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="6" cy="12" r="2.7"/><circle cx="17.6" cy="5.6" r="2.7"/><circle cx="17.6" cy="18.4" r="2.7"/>
+      <path d="m8.5 10.7 6.6-3.8M8.5 13.3l6.6 3.8"/>
+    </g>
+    <g id="g-check" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m4.4 12.6 5.2 5.2 10-11.2"/>
+    </g>
+    <g id="g-close" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m6.2 6.2 11.6 11.6M17.8 6.2 6.2 17.8"/>
+    </g>
+    <g id="g-arrow" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.4 12h14.8M13.6 6.4l5.6 5.6-5.6 5.6"/>
+    </g>
+    <g id="g-pencil" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20l1-4.4L16.6 4a2.26 2.26 0 0 1 3.2 3.2L8.2 18.8 4 20Z"/><path d="m14.3 6.3 3.2 3.2"/>
+    </g>
+    <g id="g-phone" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.8 16.9v2.6a1.9 1.9 0 0 1-2.1 1.9 18.9 18.9 0 0 1-8.2-2.9 18.6 18.6 0 0 1-5.7-5.7A18.9 18.9 0 0 1 1.9 4.6a1.9 1.9 0 0 1 1.9-2.1h2.6a1.9 1.9 0 0 1 1.9 1.6c.12.9.34 1.8.65 2.6a1.9 1.9 0 0 1-.43 2L7.4 9.9a15.2 15.2 0 0 0 5.7 5.7l1.2-1.1a1.9 1.9 0 0 1 2-.43c.84.31 1.72.53 2.62.65a1.9 1.9 0 0 1 1.68 1.98Z"/>
+    </g>
+    <g id="g-wa" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2Z"/>
+      <path d="M9.1 8.1c.3-.7.6-.7.9-.7h.7c.2 0 .5.1.7.5l.8 1.9c.1.3.1.6-.1.8l-.6.8c-.2.2-.2.5 0 .7a7.2 7.2 0 0 0 3 2.9c.3.2.6.1.8-.1l.7-.8c.2-.3.5-.3.8-.2l1.9.9c.4.2.5.4.5.7 0 .9-.7 1.9-1.3 2.2-.6.3-1.4.5-3 0a11.3 11.3 0 0 1-5.4-4.5c-1.2-1.8-1.3-3.4-.9-4.4Z" fill="currentColor" stroke="none"/>
+    </g>
+    <g id="g-max" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/>
+      <path d="M7.4 15.6V8.8l4.6 4.6 4.6-4.6v6.8"/>
+    </g>
+    <g id="g-smile" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8.8"/>
+      <path d="M8.4 13.6c.9 1.6 2.1 2.4 3.6 2.4s2.7-.8 3.6-2.4"/>
+      <circle cx="9.3" cy="9.7" r=".55" fill="currentColor" stroke="none"/>
+      <circle cx="14.7" cy="9.7" r=".55" fill="currentColor" stroke="none"/>
+    </g>
+    <g id="g-ticket" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3.2 8.6V6.8A1.8 1.8 0 0 1 5 5h14a1.8 1.8 0 0 1 1.8 1.8v1.8a2.6 2.6 0 0 0 0 6.8v1.8A1.8 1.8 0 0 1 19 19H5a1.8 1.8 0 0 1-1.8-1.8v-1.8a2.6 2.6 0 0 0 0-6.8Z"/>
+      <path d="M15.2 5v14" stroke-dasharray="2 2.4"/>
+    </g>
+  </defs>
+</svg>
+
+<!-- фон: красная дорожка с папарацци по обеим сторонам (по приложенному фото) -->
+<div class="bg" aria-hidden="true">
+  <div class="bg-scene">
+    <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#DFE6ED"/><stop offset="1" stop-color="#F3EFE4"/>
+        </linearGradient>
+        <linearGradient id="bgCarpet" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#E84753"/><stop offset="1" stop-color="#B81B29"/>
+        </linearGradient>
+        <pattern id="winP" width="26" height="22" patternUnits="userSpaceOnUse">
+          <rect x="6" y="6" width="9" height="11" rx="1" fill="#D8D2C4"/>
+        </pattern>
+        <path id="frond" d="M0 0C14 -7 31 -5 45 5 30 1 15 3 0 0Z"/>
+        <g id="palmTree">
+          <path d="M0 0C3 -28 -2 -58 5 -86" stroke="#8A7A5C" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <g fill="#7E8F6E" transform="translate(5 -86)">
+            <use href="#frond" transform="rotate(-152)"/>
+            <use href="#frond" transform="rotate(-118)"/>
+            <use href="#frond" transform="rotate(-82)"/>
+            <use href="#frond" transform="rotate(-46)"/>
+            <use href="#frond" transform="rotate(-12)"/>
+            <use href="#frond" transform="rotate(24)"/>
+          </g>
+        </g>
+      </defs>
+      <rect width="1200" height="800" fill="url(#bgSky)"/>
+      <g>
+        <rect x="0" y="252" width="1200" height="84" fill="#F1EEE6"/>
+        <rect x="0" y="252" width="1200" height="84" fill="url(#winP)" opacity=".65"/>
+        <rect x="60" y="228" width="150" height="108" fill="#F5F2EA"/>
+        <rect x="60" y="228" width="150" height="108" fill="url(#winP)" opacity=".6"/>
+        <rect x="980" y="222" width="170" height="114" fill="#F5F2EA"/>
+        <rect x="980" y="222" width="170" height="114" fill="url(#winP)" opacity=".6"/>
+        <rect x="0" y="330" width="1200" height="8" fill="#DDD6C8"/>
+      </g>
+      <use href="#palmTree" transform="translate(95 336) scale(1.05)"/>
+      <use href="#palmTree" transform="translate(300 334) scale(.85)"/>
+      <use href="#palmTree" transform="translate(520 332) scale(.7)"/>
+      <use href="#palmTree" transform="translate(705 332) scale(.72)"/>
+      <use href="#palmTree" transform="translate(930 335) scale(.9)"/>
+      <use href="#palmTree" transform="translate(1130 337) scale(1.1)"/>
+      <polygon points="600,335 140,800 1060,800" fill="url(#bgCarpet)"/>
+      <polygon points="600,335 560,335 370,800 830,800 640,335" fill="#EF5A64" opacity=".75"/>
+      <path d="M600 335 140 800M600 335 1060 800" stroke="#F6F2E8" stroke-width="4" fill="none" opacity=".8"/>
+      <g id="bgCrowd"></g>
+      <g id="bgFlashes"></g>
+    </svg>
+  </div>
+  <div class="bg-photo"></div>
+  <div class="bg-veil"></div>
+  <div class="bg-glow g1"></div><div class="bg-glow g2"></div>
+  <div id="stars"></div>
+</div>
+<canvas id="confettiCanvas" aria-hidden="true"></canvas>
+<div id="flashLayer" aria-hidden="true"></div>
+
+<main class="page">
+  <article class="card">
+    <span class="corner c-tl"></span><span class="corner c-tr"></span><span class="corner c-bl"></span><span class="corner c-br"></span>
+    <div class="filmstrip fs-top" aria-hidden="true"><i></i></div>
+
+    <header>
+      <svg class="fest-badge reveal" style="--d:0s" viewBox="0 0 120 96" aria-hidden="true">
+        <defs><path id="lf" d="M0 0C2.3-2.5 2.3-5.8 0-8.8-2.3-5.8-2.3-2.5 0 0Z" fill="url(#gGold)"/></defs>
+        <g id="laurelL">
+          <path d="M56.45 78.81A34 34 0 0 1 31.81 25.99" fill="none" stroke="#B8912A" stroke-width="1.1" stroke-linecap="round"/>
+          <use href="#lf" transform="translate(52.93 78.26) rotate(-105)"/>
+          <use href="#lf" transform="translate(52.93 78.26) rotate(-51)"/>
+          <use href="#lf" transform="translate(43.52 74.74) rotate(-88)"/>
+          <use href="#lf" transform="translate(43.52 74.74) rotate(-34)"/>
+          <use href="#lf" transform="translate(35.54 68.62) rotate(-71)"/>
+          <use href="#lf" transform="translate(35.54 68.62) rotate(-17)"/>
+          <use href="#lf" transform="translate(29.71 60.44) rotate(-54)"/>
+          <use href="#lf" transform="translate(29.71 60.44) rotate(0)"/>
+          <use href="#lf" transform="translate(26.52 50.9) rotate(-37)"/>
+          <use href="#lf" transform="translate(26.52 50.9) rotate(17)"/>
+          <use href="#lf" transform="translate(26.25 40.86) rotate(-20)"/>
+          <use href="#lf" transform="translate(26.25 40.86) rotate(34)"/>
+          <use href="#lf" transform="translate(28.94 31.17) rotate(-3)"/>
+          <use href="#lf" transform="translate(28.94 31.17) rotate(51)"/>
+          <use href="#lf" transform="translate(31.81 25.99) rotate(34)"/>
+        </g>
+        <use href="#laurelL" transform="translate(120 0) scale(-1 1)"/>
+        <use href="#g-palm" transform="translate(43.5 25) scale(1.4)" color="#B8912A" stroke-width="1.05"/>
+        <use href="#g-star" transform="translate(55.2 76) scale(.4)" color="#C9A227"/>
+      </svg>
+      <p class="eyebrow reveal" style="--d:.06s">Official Selection</p>
+      <h1 class="reveal" style="--d:.12s">
+        <span class="t-main">CANNES 2027</span>
+        <span class="t-dash">— Закрытая премьера —</span>
+      </h1>
+      <p class="subtitle reveal" style="--d:.2s">Киноакадемия жизни представляет юбилейный блокбастер</p>
+    </header>
+
+    <!-- кадр: лестница с папарацци (по приложенному фото), вспышки анимированы -->
+    <div class="still reveal" style="--d:.26s" id="stillFrame" role="button" tabindex="0" aria-label="Кадр с красной дорожки — нажмите, и папарацци устроят вспышки">
+      <div class="still-inner">
+        <svg class="still-scene" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="stSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#242C3D"/><stop offset="1" stop-color="#151B28"/>
+            </linearGradient>
+            <linearGradient id="stCarpet" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#D92637"/><stop offset="1" stop-color="#A3121F"/>
+            </linearGradient>
+            <linearGradient id="stWallGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#EDE8DF"/><stop offset="1" stop-color="#C6BFB1"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="500" fill="url(#stSky)"/>
+          <g transform="rotate(-7 400 260)">
+            <polygon id="stWallL" points="" fill="url(#stWallGrad)" opacity=".96"/>
+            <polygon id="stWallR" points="" fill="url(#stWallGrad)" opacity=".96"/>
+            <g id="stSteps"></g>
+            <g id="stGuests"></g>
+            <g id="stCrowd"></g>
+            <g id="stFlashes"></g>
+          </g>
+          <rect x="0" y="0" width="800" height="26" fill="#E9E4DB" opacity=".9"/>
+          <g fill="#D7D0C2" opacity=".9">
+            <rect x="30" y="0" width="9" height="26"/><rect x="130" y="0" width="9" height="26"/><rect x="230" y="0" width="9" height="26"/><rect x="330" y="0" width="9" height="26"/><rect x="430" y="0" width="9" height="26"/><rect x="530" y="0" width="9" height="26"/><rect x="630" y="0" width="9" height="26"/><rect x="730" y="0" width="9" height="26"/>
+          </g>
+          <polygon points="0,0 210,0 90,500 0,500" fill="#FFFFFF" opacity=".04"/>
+          <polygon points="800,0 620,0 740,500 800,500" fill="#FFFFFF" opacity=".04"/>
+        </svg>
+        <div class="still-photo"></div>
+        <span class="vf vf-tl"></span><span class="vf vf-tr"></span><span class="vf vf-bl"></span><span class="vf vf-br"></span>
+        <span class="live-tag"><i></i>LIVE</span>
+        <span class="frame-no">КАДР 01</span>
+        <div class="still-title-wrap">
+          <svg class="ic hero-palm" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-palm"/></svg>
+          <h2 class="hero-title">М-55</h2>
+          <svg class="ic hero-palm right" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-palm"/></svg>
+        </div>
+        <div class="slate">
+          <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-clapper"/></svg>Красная дорожка</span>
+          <span>Дубль 55 • 16:00</span>
+        </div>
+      </div>
+    </div>
+    <p class="sash reveal" style="--d:.32s">Мировая премьера • по приглашениям</p>
+
+    <section class="guest reveal" style="--d:.38s">
+      <p class="guest-label">Главные роли — за вами,</p>
+      <button class="guest-name" id="btnGuest" type="button" aria-label="Изменить имя гостя">
+        <span id="guestNameText">Дорогой гость</span>
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-pencil"/></svg>
+      </button>
+      <div class="chips" id="guestChips" role="group" aria-label="Именные приглашения">
+        <button class="chip" type="button" data-guest="mikhail" aria-pressed="false"><svg class="ic chip-star" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"/></svg>Михаил<small>место 01</small></button>
+        <button class="chip" type="button" data-guest="lyudmila" aria-pressed="false"><svg class="ic chip-star" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"/></svg>Людмила<small>место 02</small></button>
+        <button class="chip" type="button" data-guest="yuri" aria-pressed="false"><svg class="ic chip-star" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"/></svg>Юрий<small>место 03</small></button>
+        <button class="chip" type="button" data-guest="dmitry" aria-pressed="false"><svg class="ic chip-star" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"/></svg>Дмитрий<small>место 04</small></button>
+      </div>
+      <p class="chips-hint">Выберите имя из списка — билет, обращение и ответ станут именными.<br>Или нажмите на имя выше, чтобы вписать своё.</p>
+    </section>
+
+    <section class="cd reveal" aria-label="Обратный отсчёт до премьеры">
+      <div class="cd-head">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-clock"/></svg>
+        <span id="cdLabel">До премьеры осталось</span>
+        <span class="live-dot" id="liveDot" aria-hidden="true"></span>
+      </div>
+      <div class="cd-grid" id="cdGrid" role="timer" aria-live="off">
+        <div class="cd-cell"><span class="cd-num" id="cdD">00</span><span class="cd-lab">дней</span></div>
+        <div class="cd-cell"><span class="cd-num" id="cdH">00</span><span class="cd-lab">часов</span></div>
+        <div class="cd-cell"><span class="cd-num" id="cdM">00</span><span class="cd-lab">минут</span></div>
+        <div class="cd-cell"><span class="cd-num" id="cdS">00</span><span class="cd-lab">секунд</span></div>
+      </div>
+      <div class="cd-banner" id="cdBanner" hidden>
+        <b>🎬 Премьера началась!</b>
+        <span>Красная дорожка уже расстелена — ждём вас в зале!</span>
+      </div>
+      <p class="cd-note"><em>5 января 2027 • 16:00</em> • Красноярск (UTC+7)<br><span id="tzLocal"></span></p>
+      <noscript><p class="cd-note">Включите JavaScript, чтобы увидеть таймер, именные билеты и кнопки ответа.</p></noscript>
+    </section>
+
+    <section class="sec">
+      <div class="sec-head reveal"><h3 class="sec-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-clapper"/></svg>Программа вечера</h3></div>
+      <div class="scene reveal" style="--d:.05s">
+        <span class="medal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-clapper"/></svg></span>
+        <div><p class="scene-kicker">Сцена I • Экспромт</p><p class="scene-text">Чистая импровизация, искромётный юмор и банкет</p></div>
+      </div>
+      <div class="scene reveal" style="--d:.15s">
+        <span class="medal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-palm"/></svg></span>
+        <div><p class="scene-kicker">Сцена II • Главная интрига</p><p class="scene-text">Главная интрига вечера: вручение «Золотой пальмовой ветви»</p></div>
+      </div>
+      <div class="scene reveal" style="--d:.25s">
+        <span class="medal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-dress"/></svg></span>
+        <div><p class="scene-kicker">Сцена III • Красная дорожка</p><p class="scene-text">Выход на красную дорожку (папарацци уже наготове!)</p></div>
+      </div>
+    </section>
+
+    <!-- постер-оммаж афише Канн-65: свечу можно задуть -->
+    <section class="sec">
+      <div class="sec-head reveal"><h3 class="sec-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"/></svg>Постер премьеры</h3></div>
+      <div class="reveal" style="--d:.1s">
+        <div class="poster-frame">
+          <div class="poster" id="poster" role="button" tabindex="0" aria-pressed="false" aria-label="Постер премьеры — нажмите, чтобы задуть свечу и загадать желание">
+            <svg class="poster-art" viewBox="0 0 400 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <radialGradient id="posterSpot" cx=".5" cy=".34" r=".6">
+                  <stop offset="0" stop-color="#9A9AA6" stop-opacity=".55"/><stop offset="1" stop-color="#9A9AA6" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="flameGlow" cx=".5" cy=".5" r=".5">
+                  <stop offset="0" stop-color="#F6D879" stop-opacity=".85"/><stop offset="1" stop-color="#F6D879" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="flameGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#FFF6CE"/><stop offset=".55" stop-color="#E9B94E"/><stop offset="1" stop-color="#C8862B"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="560" fill="url(#posterSpot)"/>
+              <g>
+                <path d="M118 340 100 560h200l-18-220c-8-64-38-96-82-96s-74 32-82 96Z" fill="#0C0C11"/>
+                <path d="M148 244c8 30 26 46 48 52v14c-30-4-52-24-60-56Z" fill="#15151C"/>
+                <path d="M252 244c-8 30-26 46-48 52v14c30-4 52-24 60-56Z" fill="#15151C"/>
+                <rect x="191" y="188" width="18" height="20" rx="6" fill="#1E1E27"/>
+                <ellipse cx="200" cy="158" rx="30" ry="37" fill="#1E1E27"/>
+                <g fill="#13131A">
+                  <circle cx="168" cy="121" r="20"/><circle cx="196" cy="107" r="22"/><circle cx="226" cy="117" r="19"/>
+                  <circle cx="240" cy="141" r="16"/><circle cx="160" cy="143" r="16"/><circle cx="178" cy="101" r="13"/>
+                  <circle cx="214" cy="99" r="13"/><circle cx="246" cy="127" r="11"/><circle cx="152" cy="129" r="11"/>
+                </g>
+                <g stroke="#3E3E4A" stroke-width="2" fill="none" stroke-linecap="round">
+                  <path d="M160 112q9 -8 18 -3"/><path d="M196 96q10 -5 18 2"/><path d="M228 108q8 -2 13 6"/>
+                </g>
+                <g stroke="#5C5C6A" stroke-width="1.7" fill="none" stroke-linecap="round">
+                  <path d="M181 152q6 5 12 0"/><path d="M207 152q6 5 12 0"/>
+                </g>
+                <path d="M200 160v9" stroke="#3A3A46" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="200" cy="177" r="4.2" fill="#3C3C48"/>
+                <ellipse cx="188" cy="293" rx="10" ry="7" fill="#1E1E27"/>
+                <ellipse cx="212" cy="293" rx="10" ry="7" fill="#1E1E27"/>
+                <ellipse cx="200" cy="301" rx="47" ry="9" fill="#E7E2D7"/>
+                <rect x="168" y="272" width="64" height="27" rx="6" fill="#F2EDE4"/>
+                <path d="M168 274h64v6q-8 9-16 0-8 9-16 0-8 9-16 0-8 9-16 0Z" fill="#FBF8F1"/>
+                <path d="M170 296h60" stroke="#D8D2C6" stroke-width="1.4"/>
+                <rect x="197" y="240" width="6" height="33" rx="2" fill="#F2EDE2"/>
+                <path d="M197 246l6 4M197 256l6 4M197 266l6 4" stroke="#C9C2B4" stroke-width="1.2"/>
+                <path d="M200 236v5" stroke="#3A3A42" stroke-width="1.6" stroke-linecap="round"/>
+                <path id="smokeP" class="smoke" d="M200 232C195 220 206 212 200 200 194 188 205 180 200 168" stroke="#BFBFC9" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="64" stroke-dashoffset="64"/>
+                <g id="flameG" class="flame">
+                  <circle cx="200" cy="226" r="16" fill="url(#flameGlow)"/>
+                  <path d="M200 212C205.5 221 206.5 228 200 234 193.5 228 194.5 221 200 212Z" fill="url(#flameGrad)"/>
+                  <path d="M200 221C202.5 225 202.8 228 200 231 197.2 228 197.5 225 200 221Z" fill="#FFF9E0"/>
+                </g>
+              </g>
+            </svg>
+            <div class="poster-photo"></div>
+            <span class="p-cannes">CANNES</span>
+            <span class="p-55">55<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"/></svg></span>
+            <div class="p-foot">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-palm"/></svg>
+              <b>Festival de Cannes</b>
+              <span>5 января 2027 • Канск</span>
+            </div>
+            <span class="p-hint" id="pHint"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"/></svg><span id="pHintText">задуйте свечу</span></span>
+          </div>
+        </div>
+      </div>
+      <p class="poster-caption reveal">Оммаж легендарной афише Канн-65 • одна свеча — одно желание</p>
+    </section>
+
+    <section class="sec">
+      <div class="sec-head reveal"><h3 class="sec-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-ticket"/></svg>Дата и место</h3></div>
+      <div class="ticket-wrap reveal" style="--d:.1s">
+        <div class="ticket">
+          <div class="ticket-main">
+            <div class="t-row">
+              <svg class="ic t-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-cal"/></svg>
+              <div>
+                <p class="t-kicker">Премьера состоится:</p>
+                <p class="date-line"><span class="date-big">5 января 2027</span><span class="time-chip">16:00</span></p>
+              </div>
+            </div>
+            <div class="t-row">
+              <svg class="ic t-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-pin"/></svg>
+              <div>
+                <p class="t-kicker">Место проведения</p>
+                <p class="t-venue">Ресторан «Канны», г. Канск</p>
+                <p class="t-addr">ул. Кобрина, 26, стр. 1</p>
+                <a class="link-gold" href="https://go.2gis.com/383hF" target="_blank" rel="noopener">Открыть в 2ГИС <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-arrow"/></svg></a>
+              </div>
+            </div>
+            <div class="barcode" aria-hidden="true"></div>
+            <p class="barcode-num" id="seatLine">2 027 010 516 00 • РЯД 1 • МЕСТО 55</p>
+          </div>
+          <div class="ticket-stub">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"/></svg>
+            <span class="stub-text" id="stubText">Admit One • Cannes 2027</span>
+            <span class="stub-num" id="stubNum">№ 0055</span>
+          </div>
+        </div>
+        <span class="notch n-top" aria-hidden="true"></span><span class="notch n-bot" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-head reveal"><h3 class="sec-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-dress"/></svg>Дресс-код</h3></div>
+      <div class="dress reveal" style="--d:.1s">
+        <span class="medal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-dress"/></svg></span>
+        <p class="dress-title">Black Tie / Cocktail</p>
+        <p class="dress-text">Нарядно. Празднично.<br>С ослепительными улыбками.</p>
+        <div class="dots" aria-hidden="true">
+          <span class="dot d-black"></span><span class="dot d-gold"></span><span class="dot d-wine"></span><span class="dot d-ivory"></span>
+          <svg class="ic" viewBox="0 0 24 24"><use href="#g-smile"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="actions reveal" aria-label="Действия">
+      <button class="btn btn-primary" id="btnRsvp" type="button">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"/></svg>
+        Подтвердить присутствие
+      </button>
+      <p class="action-note">WhatsApp или MAX • ответ уйдёт Марине на +7 923 318-36-56</p>
+      <button class="btn btn-gold" id="btnCal" type="button">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-cal"/></svg>
+        Добавить в календарь
+      </button>
+      <button class="btn btn-ghost" id="btnShare" type="button">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-share"/></svg>
+        Отправить именную ссылку
+      </button>
+      <div class="alt-row">
+        <a class="link-gold" id="gcalLink" href="https://calendar.google.com" target="_blank" rel="noopener">Google Календарь <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-arrow"/></svg></a>
+        <span class="alt-sep" aria-hidden="true">•</span>
+        <button class="alt-btn" id="btnCover" type="button">Обложка PNG <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-download"/></svg></button>
+      </div>
+    </section>
+
+    <section class="sign reveal">
+      <p class="sign-line">С нетерпением жду встречи на красной дорожке!</p>
+      <p class="sign-name">Марина</p>
+      <svg class="flourish" viewBox="0 0 170 20" aria-hidden="true">
+        <path d="M4 13C34 5 62 17 88 10 112 4 138 14 158 8" fill="none" stroke="url(#gGold)" stroke-width="1.6" stroke-linecap="round"/>
+        <use href="#g-star" transform="translate(153 1) scale(.55)" color="#C9A227"/>
+      </svg>
+    </section>
+
+    <footer class="credits reveal">
+      <p>Киноакадемия жизни представляет</p>
+      <p>Режиссёр и автор сценария — Марина</p>
+      <p>В главных ролях — Михаил, Людмила, Юрий, Дмитрий</p>
+      <p>Саундтрек — смех гостей • <span class="rating">0+</span></p>
+    </footer>
+    <div class="filmstrip fs-bot" aria-hidden="true"><i></i></div>
+  </article>
+  <p class="colophon">Сделано с любовью и золотой пальмовой ветвью</p>
+</main>
+
+<!-- RSVP -->
+<div class="modal" id="rsvpModal" hidden role="dialog" aria-modal="true" aria-labelledby="rsvpTitle">
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Закрыть"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-close"/></svg></button>
+    <p class="modal-eyebrow">RSVP • Ответ на приглашение</p>
+    <h3 class="modal-title" id="rsvpTitle">Подтвердить присутствие</h3>
+    <p class="modal-sub">Сообщение уже написано — выберите мессенджер и нажмите «отправить».</p>
+    <blockquote class="msg-quote" id="rsvpQuote">«Марина, я буду на премьере М-55!🎬»</blockquote>
+    <div class="modal-actions">
+      <button class="btn btn-wa" id="rsvpWa" type="button" data-autofocus>
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-wa"/></svg> WhatsApp
+      </button>
+      <button class="btn btn-max" id="rsvpMax" type="button">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-max"/></svg> MAX
+      </button>
+      <button class="btn btn-ghost" id="rsvpCopy" type="button">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-copy"/></svg> Скопировать текст
+      </button>
+    </div>
+    <div class="phone-row">
+      <a class="phone-link" href="tel:+79233183656"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-phone"/></svg>+7 923 318-36-56</a>
+      <button class="icon-btn" id="copyPhone" type="button" aria-label="Скопировать номер Марины"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-copy"/></svg></button>
+    </div>
+    <p class="msg-note">WhatsApp откроет чат с Мариной сразу. В MAX откроется «Отправить» — выберите её чат или найдите по номеру: Контакты → «+» → «Найти по номеру».</p>
+  </div>
+</div>
+
+<!-- Имя гостя -->
+<div class="modal" id="nameModal" hidden role="dialog" aria-modal="true" aria-labelledby="nameTitle">
+  <div class="modal-card">
+    <button class="modal-x" type="button" data-close aria-label="Закрыть"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-close"/></svg></button>
+    <p class="modal-eyebrow">Именной экземпляр</p>
+    <h3 class="modal-title" id="nameTitle">Как вас представить?</h3>
+    <p class="modal-sub">Впишите имя — и приглашение станет персональным.</p>
+    <form id="nameForm">
+      <input class="name-input" id="nameInput" type="text" maxlength="40" autocomplete="name" placeholder="Например: Александра" data-autofocus>
+      <p class="name-hint">Имя сохранится на этом устройстве. Пустое поле вернёт «Дорогой гость».</p>
+      <div class="modal-actions row2">
+        <button class="btn btn-ghost" type="button" data-close>Отмена</button>
+        <button class="btn btn-primary" type="submit">Вписать</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite">
+  <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-check"/></svg>
+  <span id="toastText"></span>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  document.documentElement.classList.add('js');
+
+  /* ═══════════ НАСТРОЙКИ ═══════════ */
+  var CONFIG = {
+    phone: '79233183656',                 // номер Марины: WhatsApp и MAX (+7 923 318-36-56)
+    maxProfileUrl: '',                    // необязательно: личная ссылка MAX (https://max.ru/u/…). Пусто = «Отправить в MAX» с готовым текстом
+    rsvpMessage: 'Марина, я буду на премьере М-55!🎬'
+  };
+  var GUESTS = [
+    { slug: 'mikhail',  name: 'Михаил',  seat: '01', ticket: '0055/01' },
+    { slug: 'lyudmila', name: 'Людмила', seat: '02', ticket: '0055/02' },
+    { slug: 'yuri',     name: 'Юрий',    seat: '03', ticket: '0055/03' },
+    { slug: 'dmitry',   name: 'Дмитрий', seat: '04', ticket: '0055/04' }
+  ];
+  var ALIASES = {
+    'михаил': 'mikhail', 'mikhail': 'mikhail', 'mihail': 'mikhail',
+    'людмила': 'lyudmila', 'lyudmila': 'lyudmila', 'ludmila': 'lyudmila',
+    'юрий': 'yuri', 'yuri': 'yuri', 'yury': 'yuri', 'yurii': 'yuri', 'jurij': 'yuri',
+    'дмитрий': 'dmitry', 'dmitry': 'dmitry', 'dmitriy': 'dmitry', 'dmitri': 'dmitry', 'dimitry': 'dmitry'
+  };
+  var PREMIERE_UTC = Date.UTC(2027, 0, 5, 9, 0, 0);   // 5 января 2027, 16:00 Красноярск (UTC+7) = 09:00 UTC
+  var EVENT_START = '20270105T090000Z';               // 16:00 КРСК
+  var EVENT_END   = '20270105T150000Z';               // 22:00 КРСК
+  var EVENT_SUMMARY = 'Юбилей М-55 — Закрытая премьера';
+  var EVENT_LOCATION = 'Ресторан «Канны», г. Канск ул. Кобрина 26 ст1 https://go.2gis.com/383hF';
+  var EVENT_DESC = 'Киноакадемия жизни представляет юбилейный блокбастер М-55!\n' +
+    'Главные роли — за вами.\n\n' +
+    'Программа вечера:\n' +
+    '• Чистая импровизация, искромётный юмор и банкет\n' +
+    '• Главная интрига вечера: вручение «Золотой пальмовой ветви»\n' +
+    '• Выход на красную дорожку (папарацци уже наготове!)\n\n' +
+    'Дресс-код: Black Tie / Cocktail. Нарядно. Празднично. С ослепительными улыбками.\n\n' +
+    'С нетерпением жду встречи на красной дорожке! Марина';
+  var DEFAULT_TITLE = 'М-55 • CANNES 2027 — Закрытая премьера';
+  var DEFAULT_GUEST = 'Дорогой гость';
+
+  /* ═══════════ УТИЛИТЫ ═══════════ */
+  function $(sel, ctx) { return (ctx || document).querySelector(sel); }
+  function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
+  function rnd(a, b) { return a + Math.random() * (b - a); }
+  function pad2(v) { return v < 10 ? '0' + v : String(v); }
+  function seeded(seed) { var s = seed >>> 0; return function () { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  function mk(tag, attrs, parent) {
+    var el = document.createElementNS(SVG_NS, tag);
+    for (var k in attrs) if (Object.prototype.hasOwnProperty.call(attrs, k)) el.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(el);
+    return el;
+  }
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ═══════════ ФОН-СЦЕНА: дорожка и папарацци (по фото) ═══════════ */
+  function buildFigure(parent, x, y, s, opts) {
+    var g = mk('g', { transform: 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') scale(' + s.toFixed(2) + ')' + (opts.flip ? ' scale(-1 1)' : '') }, parent);
+    var body = opts.gown ? '#F3EFE6' : (opts.fill || '#12151D');
+    mk('circle', { cx: 0, cy: -30, r: 7, fill: opts.gown ? '#171B24' : body }, g);
+    if (opts.gown) mk('circle', { cx: 0, cy: -37, r: 4, fill: '#171B24' }, g);
+    mk('path', { d: opts.gown ? 'M-7 -22Q0 -27 7 -22L16 4Q0 9 -16 4Z' : 'M-10 -22Q0 -28 10 -22L12 2H-12Z', fill: body }, g);
+    if (opts.camera) {
+      mk('rect', { x: 4, y: -27, width: 12, height: 8, rx: 1.5, fill: '#05070C' }, g);
+      mk('circle', { cx: 18.5, cy: -23, r: 3, fill: '#1B2430' }, g);
+      mk('circle', { cx: 19.3, cy: -23.8, r: .9, fill: '#9FB4C8' }, g);
+    }
+    return g;
+  }
+  function addFlash(parent, x, y, dur, del, big) {
+    var g = mk('g', { 'class': 'pflash', transform: 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')' }, parent);
+    g.style.setProperty('--fd', dur.toFixed(2) + 's');
+    g.style.setProperty('--fdel', (-del).toFixed(2) + 's');
+    mk('circle', { cx: 0, cy: 0, r: big ? 8 : 6, fill: '#FFFFFF', opacity: .35 }, g);
+    mk('path', { d: 'M0 -11L2.2 -2.2 11 0 2.2 2.2 0 11-2.2 2.2-11 0-2.2-2.2Z', fill: '#FFFFFF' }, g);
+    mk('circle', { cx: 0, cy: 0, r: 2, fill: '#FFFFFF' }, g);
+  }
+  function buildBgScene() {
+    var crowd = $('#bgCrowd'), flashes = $('#bgFlashes');
+    if (!crowd) return;
+    var rr = seeded(20270105);
+    var spots = [];
+    for (var side = 0; side < 2; side++) {
+      for (var row = 0; row < 2; row++) {
+        for (var i = 0; i < 13; i++) {
+          var t = i / 12;
+          var y = 348 + 440 * Math.pow(t, 1.22) + (rr() - .5) * 10;
+          var edge = 600 + (side ? 1 : -1) * (460 * ((y - 335) / 465));
+          var off = (18 + 34 * t) + row * (26 + 52 * t);
+          var x = edge + (side ? off : -off) + (rr() - .5) * 8;
+          var s = .34 + .95 * t;
+          buildFigure(crowd, x, y, s, { camera: rr() < .8, flip: side === 1, fill: rr() < .5 ? '#12151D' : '#171B26' });
+          if (row === 0 && i % 3 === 1) spots.push({ x: x + (side ? -1 : 1) * 19 * s, y: y - 23 * s });
+        }
+      }
+    }
+    buildFigure(crowd, 588, 372, .4, { camera: false, fill: '#12151D' });
+    buildFigure(crowd, 615, 380, .45, { gown: true });
+    for (var f = 0; f < Math.min(6, spots.length); f++) {
+      var sp = spots[f % spots.length];
+      addFlash(flashes, sp.x, sp.y, 6 + rr() * 7, rr() * 12, false);
+    }
+  }
+
+  /* ═══════════ КАДР: лестница с папарацци (по фото) ═══════════ */
+  function buildStairs() {
+    var steps = $('#stSteps'), crowd = $('#stCrowd'), guests = $('#stGuests'), flashes = $('#stFlashes');
+    if (!steps) return;
+    var rr = seeded(55);
+    var N = 12, ptsL = [], ptsR = [], geo = [];
+    for (var i = 0; i < N; i++) {
+      var t = i / (N - 1);
+      var y = 18 + 468 * Math.pow(t, 1.28);
+      var h = 15 + 36 * t;
+      var xL = 332 - 298 * t, xR = 468 + 330 * t;
+      geo.push({ t: t, y: y, h: h, xL: xL, xR: xR });
+      mk('polygon', { points: xL + ',' + y + ' ' + xR + ',' + y + ' ' + xR + ',' + (y + h * .62) + ' ' + xL + ',' + (y + h * .62), fill: 'url(#stCarpet)' }, steps);
+      mk('rect', { x: xL, y: y, width: xR - xL, height: 2.6, fill: '#F2606A', opacity: .95 }, steps);
+      mk('polygon', { points: xL + ',' + (y + h * .62) + ' ' + xR + ',' + (y + h * .62) + ' ' + xR + ',' + (y + h) + ' ' + xL + ',' + (y + h), fill: '#7A0C15' }, steps);
+      ptsL.push((xL - 9) + ',' + y, (xL - 9) + ',' + (y + h));
+      ptsR.push((xR + 9) + ',' + y, (xR + 9) + ',' + (y + h));
+    }
+    $('#stWallL').setAttribute('points', '-60,-60 ' + ptsL.join(' ') + ' -60,560');
+    $('#stWallR').setAttribute('points', '860,-60 ' + ptsR.join(' ') + ' 860,560');
+    var spots = [];
+    for (var row = 0; row < 3; row++) {
+      for (var j = 0; j < 11; j++) {
+        var g = geo[j + 1];
+        var fx = g.xL - 24 - row * (22 + 26 * g.t) + (rr() - .5) * 9;
+        var fy = g.y + g.h * .55 + (rr() - .5) * 7;
+        var fs = .5 + .8 * g.t;
+        buildFigure(crowd, fx, fy, fs, { camera: rr() < .85, fill: rr() < .5 ? '#0D1017' : '#131826' });
+        if (row === 0 && j % 2 === 0) spots.push({ x: fx + 19 * fs, y: fy - 23 * fs });
+      }
+    }
+    var secT = [.3, .52, .72, .9];
+    for (var k = 0; k < secT.length; k++) {
+      var sg = geo[Math.round(secT[k] * (N - 1))];
+      buildFigure(crowd, sg.xR + 22, sg.y + sg.h * .5, .55 + .7 * sg.t, { camera: false, flip: true, fill: '#0D1017' });
+    }
+    var gT = [.46, .62, .8];
+    for (var m = 0; m < gT.length; m++) {
+      var gg = geo[Math.round(gT[m] * (N - 1))];
+      buildFigure(guests, gg.xR - 64 - 46 * gg.t, gg.y + gg.h * .5, .72 + .55 * gg.t, { camera: false, gown: m === 1, fill: '#0D1017' });
+    }
+    for (var f = 0; f < Math.min(7, spots.length); f++) {
+      var sp = spots[f % spots.length];
+      addFlash(flashes, sp.x, sp.y, 2.6 + rr() * 3.4, rr() * 6, true);
+    }
+  }
+
+  /* ═══════════ ЗВЁЗДЫ ═══════════ */
+  function initStars() {
+    var host = $('#stars');
+    if (!host) return;
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < 26; i++) {
+      var sp = document.createElement('span');
+      var isSvg = i % 4 === 0;
+      var flashy = i % 9 === 0;
+      sp.className = 'star' + (isSvg && !flashy ? ' svg-star' : '') + (flashy ? ' flashy' : '');
+      var sz = flashy ? rnd(5, 7) : (isSvg ? rnd(8, 13) : rnd(2, 3.6));
+      sp.style.left = rnd(1, 99).toFixed(2) + '%';
+      sp.style.top = rnd(1, 99).toFixed(2) + '%';
+      sp.style.width = sz.toFixed(1) + 'px';
+      sp.style.height = sz.toFixed(1) + 'px';
+      sp.style.setProperty('--tw', (flashy ? rnd(8, 15) : rnd(2.6, 6)).toFixed(2) + 's');
+      sp.style.setProperty('--td', (-rnd(0, 12)).toFixed(2) + 's');
+      if (isSvg && !flashy) sp.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-star"></use></svg>';
+      frag.appendChild(sp);
+    }
+    host.appendChild(frag);
+  }
+
+  /* ═══════════ ПОЯВЛЕНИЕ ПРИ ПРОКРУТКЕ ═══════════ */
+  function initReveal() {
+    if (!('IntersectionObserver' in window) || reduceMotion) return;
+    document.documentElement.classList.add('js-anim');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    $$('.reveal').forEach(function (el) { io.observe(el); });
+  }
+
+  /* ═══════════ ТОСТ ═══════════ */
+  var toastTimer = null;
+  function toast(msg) {
+    var box = $('#toast');
+    $('#toastText').textContent = msg;
+    box.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { box.classList.remove('show'); }, 2800);
+  }
+
+  /* ═══════════ КОПИРОВАНИЕ ═══════════ */
+  function fallbackCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;top:-1000px;left:-1000px;opacity:0';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (err) { return false; }
+  }
+  function copyText(text) {
+    return new Promise(function (resolve) {
+      if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { resolve(true); }, function () { resolve(fallbackCopy(text)); });
+      } else { resolve(fallbackCopy(text)); }
+    });
+  }
+
+  /* ═══════════ ВСПЫШКА ═══════════ */
+  function flash() {
+    if (reduceMotion) return;
+    var fl = $('#flashLayer');
+    fl.classList.remove('go');
+    void fl.offsetWidth;
+    fl.classList.add('go');
+  }
+
+  /* ═══════════ КОНФЕТТИ ═══════════ */
+  var cCanvas = $('#confettiCanvas');
+  var cCtx = cCanvas.getContext('2d');
+  var cDpr = Math.min(window.devicePixelRatio || 1, 2);
+  var pieces = [];
+  var cRaf = null;
+  var COLORS = ['#C9A227', '#E6C878', '#F0DFAE', '#8E1F33', '#C22030', '#22304F', '#FFF6DC'];
+  function sizeCanvas() {
+    cCanvas.width = Math.floor(window.innerWidth * cDpr);
+    cCanvas.height = Math.floor(window.innerHeight * cDpr);
+    cCanvas.style.width = window.innerWidth + 'px';
+    cCanvas.style.height = window.innerHeight + 'px';
+    cCtx.setTransform(cDpr, 0, 0, cDpr, 0, 0);
+  }
+  function confettiBurst(count) {
+    if (reduceMotion) return;
+    var n = Math.min(count || 120, 220);
+    for (var i = 0; i < n; i++) {
+      var roll = Math.random();
+      pieces.push({
+        x: rnd(0, window.innerWidth), y: rnd(-window.innerHeight * 0.25, -12),
+        vx: rnd(-1.4, 1.4), vy: rnd(1.6, 4.2),
+        w: rnd(5, 10), h: rnd(7, 14),
+        rot: rnd(0, Math.PI * 2), vr: rnd(-0.12, 0.12),
+        sway: rnd(0, Math.PI * 2), life: 0, ttl: rnd(170, 260),
+        color: COLORS[(Math.random() * COLORS.length) | 0],
+        shape: roll < 0.18 ? 'film' : (roll < 0.55 ? 'rect' : 'circle')
+      });
+    }
+    if (pieces.length > 420) pieces.splice(0, pieces.length - 420);
+    if (!cRaf) cRaf = requestAnimationFrame(confettiLoop);
+  }
+  function confettiLoop() {
+    cCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+    var next = [];
+    for (var i = 0; i < pieces.length; i++) {
+      var p = pieces[i];
+      p.life++; p.sway += 0.06;
+      p.x += p.vx + Math.sin(p.sway) * 0.6;
+      p.y += p.vy; p.vy += 0.045; p.rot += p.vr;
+      if (p.life >= p.ttl || p.y > window.innerHeight + 30) continue;
+      var alpha = p.life > p.ttl - 40 ? Math.max(0, (p.ttl - p.life) / 40) : 1;
+      cCtx.save();
+      cCtx.globalAlpha = alpha;
+      cCtx.translate(p.x, p.y);
+      cCtx.rotate(p.rot);
+      if (p.shape === 'film') {
+        cCtx.fillStyle = '#22304F';
+        cCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        cCtx.fillStyle = '#F0DFAE';
+        cCtx.fillRect(-p.w / 2 + 1, -p.h / 2 + 1, 2, 2);
+        cCtx.fillRect(p.w / 2 - 3, -p.h / 2 + 1, 2, 2);
+        cCtx.fillRect(-p.w / 2 + 1, p.h / 2 - 3, 2, 2);
+        cCtx.fillRect(p.w / 2 - 3, p.h / 2 - 3, 2, 2);
+      } else if (p.shape === 'rect') {
+        cCtx.fillStyle = p.color;
+        cCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * 0.6);
+      } else {
+        cCtx.fillStyle = p.color;
+        cCtx.beginPath();
+        cCtx.arc(0, 0, p.w * 0.4, 0, Math.PI * 2);
+        cCtx.fill();
+      }
+      cCtx.restore();
+      next.push(p);
+    }
+    pieces = next;
+    if (pieces.length) { cRaf = requestAnimationFrame(confettiLoop); }
+    else { cRaf = null; cCtx.clearRect(0, 0, window.innerWidth, window.innerHeight); }
+  }
+
+  /* ═══════════ ТАЙМЕР ═══════════ */
+  var cdEls = { d: $('#cdD'), h: $('#cdH'), m: $('#cdM'), s: $('#cdS') };
+  var cdTimer = null;
+  var premiered = false;
+  function setNum(el, val) {
+    var txt = pad2(val);
+    if (el.textContent !== txt) {
+      el.textContent = txt;
+      if (!reduceMotion) { el.classList.remove('tick'); void el.offsetWidth; el.classList.add('tick'); }
+    }
+  }
+  function premiere() {
+    if (premiered) return;
+    premiered = true;
+    if (cdTimer) { clearInterval(cdTimer); cdTimer = null; }
+    $('#cdGrid').hidden = true;
+    $('#cdBanner').hidden = false;
+    $('#cdLabel').textContent = 'Сеанс начался';
+    var dot = $('#liveDot');
+    if (dot) dot.hidden = true;
+    confettiBurst(180);
+    flash();
+  }
+  function tick() {
+    var diff = PREMIERE_UTC - Date.now();
+    if (diff <= 0) { premiere(); return; }
+    setNum(cdEls.d, Math.floor(diff / 86400000));
+    setNum(cdEls.h, Math.floor(diff / 3600000) % 24);
+    setNum(cdEls.m, Math.floor(diff / 60000) % 60);
+    setNum(cdEls.s, Math.floor(diff / 1000) % 60);
+  }
+  function initCountdown() {
+    if (PREMIERE_UTC - Date.now() <= 0) { premiere(); return; }
+    tick();
+    cdTimer = setInterval(tick, 1000);
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden && !premiered) tick();
+    });
+  }
+  function initLocalTime() {
+    var el = $('#tzLocal');
+    try {
+      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+      if (tz === 'Asia/Krasnoyarsk') {
+        el.textContent = 'Вы в часовом поясе премьеры — время указано местное.';
+      } else {
+        var fmt = new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+        el.textContent = 'В вашем часовом поясе премьера начнётся: ' + fmt.format(new Date(PREMIERE_UTC)) + '.';
+      }
+    } catch (err) { el.hidden = true; }
+  }
+
+  /* ═══════════ МОДАЛЬНЫЕ ОКНА ═══════════ */
+  var activeModal = null;
+  var lastFocus = null;
+  function openModal(id) {
+    var m = $('#' + id);
+    if (!m) return;
+    lastFocus = document.activeElement;
+    activeModal = m;
+    m.hidden = false;
+    document.body.classList.add('locked');
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { if (activeModal === m) m.classList.add('open'); });
+    });
+    var first = m.querySelector('[data-autofocus]') || m.querySelector('button, input, a');
+    if (first) setTimeout(function () { first.focus(); }, 90);
+  }
+  function closeModal() {
+    if (!activeModal) return;
+    var m = activeModal;
+    activeModal = null;
+    m.classList.remove('open');
+    document.body.classList.remove('locked');
+    setTimeout(function () { m.hidden = true; }, 260);
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  $$('.modal').forEach(function (m) {
+    m.addEventListener('click', function (ev) { if (ev.target === m) closeModal(); });
+  });
+  $$('[data-close]').forEach(function (btn) { btn.addEventListener('click', closeModal); });
+  document.addEventListener('keydown', function (ev) {
+    if (!activeModal) return;
+    if (ev.key === 'Escape') { closeModal(); return; }
+    if (ev.key === 'Tab') {
+      var foc = $$('button, [href], input', activeModal).filter(function (el) { return !el.disabled; });
+      if (!foc.length) return;
+      var first = foc[0], last = foc[foc.length - 1];
+      if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
+      else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
+    }
+  });
+
+  /* ═══════════ ИМЯ ГОСТЯ И СПИСОК ═══════════ */
+  var guest = { name: DEFAULT_GUEST, slug: null, seat: '55', ticket: '0055', custom: false };
+  function cleanName(v) {
+    return String(v || '').replace(/[<>{}[\]]/g, '').replace(/\s+/g, ' ').trim().slice(0, 40);
+  }
+  function resolveGuest(raw) {
+    var key = String(raw || '').toLowerCase().trim();
+    var slug = ALIASES[key];
+    if (!slug) return null;
+    for (var i = 0; i < GUESTS.length; i++) if (GUESTS[i].slug === slug) return GUESTS[i];
+    return null;
+  }
+  function buildMsg() {
+    return CONFIG.rsvpMessage + ((guest.slug || guest.custom) ? ' — ' + guest.name : '');
+  }
+  function applyGuest(silent) {
+    $$('.chip').forEach(function (ch) {
+      ch.setAttribute('aria-pressed', ch.getAttribute('data-guest') === guest.slug ? 'true' : 'false');
+    });
+    var nameEl = $('#guestNameText');
+    nameEl.textContent = guest.name;
+    if (!reduceMotion) { nameEl.classList.remove('swap'); void nameEl.offsetWidth; nameEl.classList.add('swap'); }
+    $('#stubNum').textContent = '№ ' + guest.ticket;
+    $('#stubText').textContent = 'Admit One • ' + ((guest.slug || guest.custom) ? guest.name : 'Cannes 2027');
+    $('#seatLine').textContent = '2 027 010 516 00 • РЯД 1 • МЕСТО ' + guest.seat;
+    $('#rsvpQuote').textContent = '«' + buildMsg() + '»';
+    document.title = (guest.slug || guest.custom) ? ('М-55 • Приглашение для ' + guest.name) : DEFAULT_TITLE;
+    try { localStorage.setItem('m55_guest', (guest.slug || guest.custom) ? guest.name : ''); } catch (err) {}
+    if (!silent) { toast('Приглашение для ' + guest.name + ' готово ✨'); confettiBurst(50); }
+  }
+  function selectGuest(g, silent) {
+    guest = { name: g.name, slug: g.slug, seat: g.seat, ticket: g.ticket, custom: false };
+    applyGuest(silent);
+  }
+  function selectCustom(name, silent) {
+    guest = { name: name, slug: null, seat: '55', ticket: '0055', custom: true };
+    applyGuest(silent);
+  }
+  function initGuest() {
+    var params = new URLSearchParams(location.search);
+    var fromUrl = cleanName(params.get('name') || params.get('to') || params.get('guest') || '');
+    var stored = '';
+    try { stored = cleanName(localStorage.getItem('m55_guest') || ''); } catch (err) {}
+    var raw = fromUrl || stored;
+    var known = resolveGuest(raw);
+    if (known) selectGuest(known, true);
+    else if (raw) selectCustom(raw, true);
+    else applyGuest(true);
+  }
+  $$('.chip').forEach(function (ch) {
+    ch.addEventListener('click', function () {
+      var slug = ch.getAttribute('data-guest');
+      for (var i = 0; i < GUESTS.length; i++) {
+        if (GUESTS[i].slug === slug) {
+          if (guest.slug === slug) { toast(guest.name + ', ваше место уже в билете ✨'); return; }
+          selectGuest(GUESTS[i], false);
+          return;
+        }
+      }
+    });
+  });
+  $('#btnGuest').addEventListener('click', function () {
+    $('#nameInput').value = (guest.slug || guest.custom) ? guest.name : '';
+    openModal('nameModal');
+  });
+  $('#nameForm').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var val = cleanName($('#nameInput').value);
+    closeModal();
+    if (!val) {
+      guest = { name: DEFAULT_GUEST, slug: null, seat: '55', ticket: '0055', custom: false };
+      applyGuest(true);
+      toast('Имя сброшено');
+      return;
+    }
+    var known = resolveGuest(val);
+    if (known) selectGuest(known, false);
+    else selectCustom(val, false);
+  });
+
+  /* ═══════════ RSVP: WhatsApp и MAX на +7 923 318-36-56 ═══════════ */
+  function celebrate(msg) { toast(msg); flash(); confettiBurst(140); }
+  $('#btnRsvp').addEventListener('click', function () { openModal('rsvpModal'); });
+  $('#rsvpWa').addEventListener('click', function () {
+    var url = 'https://wa.me/' + CONFIG.phone + '?text=' + encodeURIComponent(buildMsg());
+    window.open(url, '_blank', 'noopener');
+    closeModal();
+    celebrate('Открываем WhatsApp — сообщение для Марины готово');
+  });
+  $('#rsvpMax').addEventListener('click', function () {
+    var msg = buildMsg();
+    var url;
+    if (CONFIG.maxProfileUrl) {
+      copyText(msg);
+      url = CONFIG.maxProfileUrl;
+    } else {
+      url = 'https://max.ru/:share?text=' + encodeURIComponent(msg);
+    }
+    window.open(url, '_blank', 'noopener');
+    closeModal();
+    celebrate(CONFIG.maxProfileUrl ? 'Текст скопирован — вставьте его в чате MAX' : 'Открываем MAX — выберите чат с Мариной');
+  });
+  $('#rsvpCopy').addEventListener('click', function () {
+    copyText(buildMsg()).then(function (ok) {
+      toast(ok ? 'Сообщение скопировано' : 'Не удалось скопировать — перепишите текст выше');
+    });
+  });
+  $('#copyPhone').addEventListener('click', function () {
+    copyText('+' + CONFIG.phone).then(function (ok) {
+      toast(ok ? 'Номер Марины скопирован' : 'Номер: +7 923 318-36-56');
+    });
+  });
+
+  /* ═══════════ КАЛЕНДАРЬ (.ics через Blob) ═══════════ */
+  function icsEscape(s) {
+    return s.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
+  }
+  function foldLine(line) {
+    if (!window.TextEncoder) return line;
+    var enc = new TextEncoder();
+    var chars = Array.from(line);
+    var out = [], cur = '', bytes = 0;
+    for (var i = 0; i < chars.length; i++) {
+      var ch = chars[i];
+      var b = enc.encode(ch).length;
+      if (bytes + b > 75) { out.push(cur); cur = ' ' + ch; bytes = 1 + b; }
+      else { cur += ch; bytes += b; }
+    }
+    out.push(cur);
+    return out.join('\r\n');
+  }
+  function buildICS() {
+    var stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z/, 'Z');
+    var lines = [
+      'BEGIN:VCALENDAR',
+      'VERSION:2.0',
+      'PRODID:-//M55//Cannes 2027 Invitation//RU',
+      'CALSCALE:GREGORIAN',
+      'METHOD:PUBLISH',
+      'BEGIN:VEVENT',
+      'UID:m55-cannes-20270105@invitation',
+      'DTSTAMP:' + stamp,
+      'DTSTART:' + EVENT_START,
+      'DTEND:' + EVENT_END,
+      'SUMMARY:' + icsEscape(EVENT_SUMMARY),
+      'LOCATION:' + icsEscape(EVENT_LOCATION),
+      'DESCRIPTION:' + icsEscape(EVENT_DESC),
+      'URL:https://go.2gis.com/383hF',
+      'STATUS:CONFIRMED',
+      'BEGIN:VALARM',
+      'TRIGGER:-PT1440M',
+      'ACTION:DISPLAY',
+      'DESCRIPTION:' + icsEscape('До премьеры М-55 — 24 часа! Приготовьте наряд и ослепительную улыбку.'),
+      'END:VALARM',
+      'END:VEVENT',
+      'END:VCALENDAR'
+    ];
+    return lines.map(foldLine).join('\r\n') + '\r\n';
+  }
+  var gcalUrl = 'https://calendar.google.com/calendar/render?action=TEMPLATE' +
+    '&text=' + encodeURIComponent(EVENT_SUMMARY) +
+    '&dates=' + EVENT_START + '/' + EVENT_END +
+    '&ctz=Asia/Krasnoyarsk' +
+    '&details=' + encodeURIComponent(EVENT_DESC) +
+    '&location=' + encodeURIComponent(EVENT_LOCATION);
+  $('#gcalLink').href = gcalUrl;
+  $('#btnCal').addEventListener('click', function () {
+    try {
+      var blob = new Blob([buildICS()], { type: 'text/calendar;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement('a');
+      link.href = url;
+      link.download = 'M-55-cannes-premiere.ics';
+      document.body.appendChild(link);
+      link.click();
+      setTimeout(function () { URL.revokeObjectURL(url); link.remove(); }, 4000);
+      toast('Файл готов — откройте его, и премьера появится в календаре');
+      confettiBurst(70);
+    } catch (err) {
+      window.open(gcalUrl, '_blank', 'noopener');
+      toast('Открываем Google Календарь');
+    }
+  });
+
+  /* ═══════════ ИМЕННАЯ ССЫЛКА ═══════════ */
+  function inviteUrl() {
+    if (location.protocol.indexOf('http') !== 0) return '';
+    var base = location.origin + location.pathname;
+    if (guest.slug) return base + '?name=' + guest.slug;
+    if (guest.custom) return base + '?name=' + encodeURIComponent(guest.name);
+    return base;
+  }
+  $('#btnShare').addEventListener('click', function () {
+    var url = inviteUrl();
+    var who = (guest.slug || guest.custom) ? guest.name + ', вас ждёт' : 'Вас ждёт';
+    var text = who + ' закрытая премьера М-55! 🎬 5 января 2027, 16:00 • Ресторан «Канны», г. Канск. Black Tie / Cocktail.';
+    var data = { title: 'CANNES 2027 — М-55', text: text };
+    if (url) data.url = url;
+    if (navigator.share) {
+      navigator.share(data).then(function () {
+        toast('Спасибо, что делитесь премьерой!');
+      }).catch(function (err) {
+        if (err && err.name === 'AbortError') return;
+        copyText(url ? url + '\n' + text : text).then(function (ok) { toast(ok ? 'Именная ссылка скопирована' : 'Поделиться не удалось'); });
+      });
+    } else {
+      copyText(url ? url + '\n' + text : text).then(function (ok) {
+        toast(ok ? 'Именная ссылка скопирована — отправьте гостю' : 'Поделиться не удалось');
+      });
+    }
+  });
+
+  /* ═══════════ ПОСТЕР: задуть свечу ═══════════ */
+  var candleLit = true;
+  var posterPhotoMode = false;
+  function initPoster() {
+    try {
+      var v = getComputedStyle(document.documentElement).getPropertyValue('--photo-poster').trim();
+      posterPhotoMode = v && v !== 'none';
+    } catch (err) { posterPhotoMode = false; }
+    if (posterPhotoMode) $('#pHintText').textContent = 'кадр для истории';
+  }
+  function posterAction() {
+    var poster = $('#poster');
+    if (posterPhotoMode) {
+      flash();
+      confettiBurst(110);
+      toast('Кадр для истории! 📸');
+      return;
+    }
+    var flame = $('#flameG'), smoke = $('#smokeP');
+    if (candleLit) {
+      candleLit = false;
+      flame.classList.add('out');
+      smoke.classList.remove('smoking');
+      void smoke.getBoundingClientRect();
+      smoke.classList.add('smoking');
+      $('#pHintText').textContent = 'зажечь снова';
+      poster.setAttribute('aria-pressed', 'true');
+      confettiBurst(120);
+      flash();
+      toast('Желание загадано! ✨ Сбудется к премьере');
+    } else {
+      candleLit = true;
+      flame.classList.remove('out');
+      smoke.classList.remove('smoking');
+      $('#pHintText').textContent = 'задуйте свечу';
+      poster.setAttribute('aria-pressed', 'false');
+      toast('Свеча снова горит — загадайте ещё раз');
+    }
+  }
+  $('#poster').addEventListener('click', posterAction);
+  $('#poster').addEventListener('keydown', function (ev) {
+    if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); posterAction(); }
+  });
+
+  /* ═══════════ ПАПАРАЦЦИ ПО НАЖАТИЮ НА КАДР ═══════════ */
+  var stillFrame = $('#stillFrame');
+  function heroPaparazzi() { flash(); confettiBurst(90); }
+  stillFrame.addEventListener('click', heroPaparazzi);
+  stillFrame.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); heroPaparazzi(); }
+  });
+
+  /* ═══════════ ОБЛОЖКА PNG 1200×630 ═══════════ */
+  function rr2(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+  function drawCover() {
+    var W = 1200, H = 630;
+    var cv = document.createElement('canvas');
+    cv.width = W; cv.height = H;
+    var ctx = cv.getContext('2d');
+    ctx.fillStyle = '#FAF5E9';
+    ctx.fillRect(0, 0, W, H);
+    var glow = ctx.createRadialGradient(600, 150, 60, 600, 150, 720);
+    glow.addColorStop(0, 'rgba(233,205,122,.4)');
+    glow.addColorStop(1, 'rgba(233,205,122,0)');
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#1B2740';
+    ctx.fillRect(0, 0, W, 34);
+    ctx.fillRect(0, H - 34, W, 34);
+    ctx.fillStyle = '#FAF5E9';
+    for (var hx = 16; hx < W - 16; hx += 30) {
+      rr2(ctx, hx, 7, 13, 6, 2); ctx.fill();
+      rr2(ctx, hx, 21, 13, 6, 2); ctx.fill();
+      rr2(ctx, hx, H - 27, 13, 6, 2); ctx.fill();
+      rr2(ctx, hx, H - 13, 13, 6, 2); ctx.fill();
+    }
+    ctx.strokeStyle = '#C9A227';
+    ctx.lineWidth = 2.5;
+    ctx.strokeRect(50, 50, W - 100, H - 100);
+    ctx.strokeStyle = 'rgba(178,141,42,.5)';
+    ctx.lineWidth = 1;
+    ctx.strokeRect(62, 62, W - 124, H - 124);
+    ctx.fillStyle = '#C22030';
+    ctx.beginPath();
+    ctx.moveTo(440, 560); ctx.lineTo(760, 560); ctx.lineTo(880, 596); ctx.lineTo(320, 596);
+    ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#E4404C';
+    ctx.beginPath();
+    ctx.moveTo(560, 560); ctx.lineTo(640, 560); ctx.lineTo(706, 596); ctx.lineTo(494, 596);
+    ctx.closePath(); ctx.fill();
+    var palmPaths = $$('#g-palm path').map(function (p) { return new Path2D(p.getAttribute('d')); });
+    ctx.save();
+    ctx.translate(556, 80);
+    ctx.scale(3.7, 3.7);
+    ctx.strokeStyle = '#B8912A';
+    ctx.lineWidth = 0.8;
+    ctx.lineCap = 'round';
+    palmPaths.forEach(function (pp) { ctx.stroke(pp); });
+    ctx.restore();
+    var starPath = new Path2D($('#g-star path').getAttribute('d'));
+    var sparkSpots = [[180, 150, 1.4], [1010, 130, 1.1], [150, 470, 1.0], [1060, 440, 1.5], [930, 250, 0.8], [260, 300, 0.8]];
+    sparkSpots.forEach(function (s) {
+      ctx.save();
+      ctx.translate(s[0], s[1]);
+      ctx.scale(s[2], s[2]);
+      ctx.globalAlpha = 0.55;
+      ctx.fillStyle = '#C9A227';
+      ctx.fill(starPath);
+      ctx.restore();
+    });
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#22304F';
+    ctx.font = '900 62px "Playfair Display Variable", Georgia, serif';
+    ctx.fillText('CANNES 2027', 600, 252);
+    ctx.fillStyle = '#8A6A12';
+    ctx.font = '700 21px "Montserrat Variable", Arial, sans-serif';
+    ctx.fillText('— З А К Р Ы Т А Я   П Р Е М Ь Е Р А —', 600, 296);
+    ctx.fillStyle = '#4A5573';
+    ctx.font = 'italic 500 24px "Playfair Display Variable", Georgia, serif';
+    ctx.fillText('Киноакадемия жизни представляет юбилейный блокбастер', 600, 338);
+    var gold = ctx.createLinearGradient(420, 360, 780, 480);
+    gold.addColorStop(0, '#8A6410');
+    gold.addColorStop(0.35, '#F6E3A3');
+    gold.addColorStop(0.6, '#C9A227');
+    gold.addColorStop(1, '#8A6410');
+    ctx.fillStyle = gold;
+    ctx.font = '900 168px "Playfair Display Variable", Georgia, serif';
+    ctx.fillText('М-55', 600, 492);
+    ctx.fillStyle = '#6E1423';
+    rr2(ctx, 330, 516, 540, 44, 6);
+    ctx.fill();
+    ctx.fillStyle = '#F0DFAE';
+    ctx.font = '600 17px "Montserrat Variable", Arial, sans-serif';
+    ctx.fillText('5 ЯНВАРЯ 2027 • 16:00 • РЕСТОРАН «КАННЫ», КАНСК', 600, 544);
+    var save = function (blob) {
+      if (!blob) { toast('Не удалось создать обложку'); return; }
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement('a');
+      link.href = url;
+      link.download = 'og-cover.png';
+      document.body.appendChild(link);
+      link.click();
+      setTimeout(function () { URL.revokeObjectURL(url); link.remove(); }, 4000);
+      toast('Обложка сохранена — положите og-cover.png рядом с index.html');
+    };
+    if (cv.toBlob) cv.toBlob(save, 'image/png');
+    else {
+      var dataUrl = cv.toDataURL('image/png');
+      var link2 = document.createElement('a');
+      link2.href = dataUrl;
+      link2.download = 'og-cover.png';
+      document.body.appendChild(link2);
+      link2.click();
+      link2.remove();
+      toast('Обложка сохранена');
+    }
+  }
+  $('#btnCover').addEventListener('click', function () {
+    var ready = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+    ready.then(function () { setTimeout(drawCover, 60); });
+  });
+
+  /* ═══════════ СТАРТ ═══════════ */
+  window.addEventListener('resize', sizeCanvas);
+  sizeCanvas();
+  buildBgScene();
+  buildStairs();
+  initStars();
+  initReveal();
+  initGuest();
+  initLocalTime();
+  initPoster();
+  initCountdown();
+})();
+</script>
+</body>
+</html>
